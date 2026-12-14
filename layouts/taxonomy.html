@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="prose">
+  <h1>{{ i18n "topics" }}</h1>
+  <ul class="terms">
+    {{ range .Data.Terms.Alphabetical }}
+    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a> <span class="count">({{ .Count }})</span></li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}

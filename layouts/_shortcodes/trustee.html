@@ -1,0 +1,9 @@
+{{/* Usage: {{< trustee name="…" role="…" photo="photo.jpg" >}} short biography {{< /trustee >}} */}}
+<div class="trustee">
+  {{ with .Get "photo" }}{{ with $.Page.Resources.Get . }}{{ with .Fill "240x240 Center webp q85" }}<img src="{{ .RelPermalink }}" alt="" width="120" height="120">{{ end }}{{ end }}{{ else }}<div class="trustee-initial" aria-hidden="true">❁</div>{{ end }}
+  <div>
+    <h3>{{ .Get "name" }}</h3>
+    {{ with .Get "role" }}<p class="role">{{ . }}</p>{{ end }}
+    {{ .Inner | markdownify }}
+  </div>
+</div>

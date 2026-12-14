@@ -1,0 +1,29 @@
+{{ define "main" }}
+<section class="hero">
+  <img class="hero-emblem" src="{{ "emblem.svg" | relURL }}" alt="" width="96" height="96">
+  <h1>{{ site.Title }}</h1>
+  <p class="tagline">{{ site.Params.tagline }}</p>
+</section>
+
+<div class="prose home-intro">
+  {{ partial "placeholder.html" . }}
+  {{ .Content }}
+</div>
+
+<section class="pillars">
+  {{ range .Params.pillars }}
+  <a class="pillar" href="{{ .link | relLangURL }}">
+    <h2>{{ .title }}</h2>
+    <p>{{ .text }}</p>
+  </a>
+  {{ end }}
+</section>
+
+{{ $recent := where (where site.RegularPages "Section" "in" (slice "research" "programmes" "prachara")) "Params.placeholder" "!=" true }}
+{{ with first 5 $recent }}
+<section class="recent">
+  <h2>{{ i18n "recent" }}</h2>
+  {{ range . }}{{ partial "card.html" . }}{{ end }}
+</section>
+{{ end }}
+{{ end }}

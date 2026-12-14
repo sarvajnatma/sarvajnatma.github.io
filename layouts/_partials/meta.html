@@ -1,0 +1,7 @@
+<p class="meta">
+  {{ if .Params.upcoming }}<span class="badge">{{ i18n "upcoming" }}</span>{{ end }}
+  {{ with .Params.when }}<span>{{ . }}</span>{{ else }}{{ if not .Date.IsZero }}<span><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></span>{{ end }}{{ end }}
+  {{ with .Params.venue }}<span>{{ . }}</span>{{ end }}
+  {{ with .Params.authors }}<span>{{ i18n "author" }}: {{ delimit . ", " }}</span>{{ end }}
+  {{ with .GetTerms "topics" }}<span>{{ i18n "topics" }}: {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}</span>{{ end }}
+</p>

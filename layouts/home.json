@@ -1,0 +1,10 @@
+{{- $items := slice -}}
+{{- range where site.RegularPages "Params.excludeFromSearch" "!=" true -}}
+  {{- $items = $items | append (dict
+      "t" .Title
+      "u" .RelPermalink
+      "s" (.Section)
+      "c" (.Plain | truncate 4000 "")
+  ) -}}
+{{- end -}}
+{{- $items | jsonify -}}

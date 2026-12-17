@@ -7,6 +7,12 @@ venue: "Śrī Śaṅkara Maṭham, Kumbakonam"
 
 Under the guidance of the Jagadguru Śaṅkarācāryas of the Śrī Kāñcī Kāmakoṭi Mūlāmnāya Sarvajña Pīṭham, the first *Vaidika Saṃskṛti Śibiram* for Veda Pāṭhaśālā students was held at our Śrī Śaṅkara Maṭham, Kumbakonam, in view of the Ārādhanā Tithi of Pūjyaśrī Sarvajñātma Śrīcaraṇa.
 
+## Videos
+
+Recordings of the sessions are available on YouTube.
+
+{{< link-button href="https://www.youtube.com/playlist?list=PL0V6RhfDcIOHWoJ6PC5tOC2_Y4KlEI848" label="Watch the playlist" >}}
+
 ## Programme
 
 ### Ekādaśī, 23 May (Friday)

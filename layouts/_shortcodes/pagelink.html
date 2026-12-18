@@ -1,0 +1,2 @@
+{{/* Usage: {{< pagelink ref="shrimukham" label="…" >}} — a button linking to another page in the current language */}}
+<p><a class="button" href="{{ .Page.RelRef (dict "path" (.Get "ref")) }}">{{ .Get "label" }}</a></p>

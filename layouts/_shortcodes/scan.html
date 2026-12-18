@@ -1,0 +1,5 @@
+{{/* Usage: {{< scan src="/shrimukham/page-1.jpg" alt="…" caption="…" >}} — a scanned document image, click to open full size */}}
+<figure class="scan">
+  <a href="{{ .Get "src" | relURL }}" target="_blank" rel="noopener"><img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}" loading="lazy"></a>
+  {{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

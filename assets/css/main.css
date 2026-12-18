@@ -245,3 +245,16 @@ th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid var(--
 
 /* Link to a single video next to a session */
 .video-link { white-space: nowrap; font-size: .9em; margin-left: .4em; }
+
+/* Scanned documents (Shrimukham page): small, side by side, stacked on narrow screens */
+.scans { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin: 1.5rem 0; }
+.scan { margin: 0; flex: 0 1 16rem; text-align: center; }
+.scan img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.scan figcaption { color: var(--muted); font-size: .85rem; margin-top: .4rem; }
+.scan a { cursor: zoom-in; }
+.lightbox {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center;
+  background: rgba(0,0,0,.85); padding: 1rem; cursor: zoom-out; overflow: auto;
+}
+.lightbox img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+body.lightbox-open { overflow: hidden; }

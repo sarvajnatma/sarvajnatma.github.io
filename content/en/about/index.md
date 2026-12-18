@@ -5,6 +5,8 @@ weight: 10
 
 Sarvajñātma Pratiṣṭhānam is an institution dedicated to the development of education and research in the Bhāratīya vidyās.
 
+{{< pagelink ref="shrimukham" label="Jagadguru's Shrimukham" >}}
+
 ## Origin
 
 Sarvajñātma Pratiṣṭhānam was founded in the year of the 2500th Ārādhanā of Śrī Śaṅkara Bhagavatpāda (Kalyabda 5126, CE 2024), with the blessings of Jagadguru Śrī Śaṅkara Vijayendra Sarasvatī Śaṅkarācārya Śrīcaraṇa. It is named after Śrī Sarvajñātmendra Sarasvatī Śrīcaraṇa, the third Pīṭhādhipati of the Śrī Kāñcī Kāmakoṭi Mūlāmnāya Sarvajña Pīṭham.

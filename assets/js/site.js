@@ -57,3 +57,33 @@
   var param = new URLSearchParams(location.search).get("q");
   if (param) { input.value = param; }
 })();
+
+// ---- Lightbox for scanned documents (.scan links): click to zoom; Esc, click or backdrop to close.
+// Without JavaScript the link simply opens the full image.
+(function () {
+  var links = document.querySelectorAll(".scan > a");
+  if (!links.length) return;
+  var box = null, last = null;
+  function close() {
+    if (!box) return;
+    box.remove(); box = null; document.body.classList.remove("lightbox-open");
+    if (last) last.focus();
+  }
+  function open(a, e) {
+    e.preventDefault();
+    last = a;
+    box = document.createElement("div");
+    box.className = "lightbox";
+    box.setAttribute("role", "dialog");
+    box.setAttribute("aria-modal", "true");
+    var img = document.createElement("img");
+    img.src = a.href;
+    img.alt = (a.querySelector("img") || {}).alt || "";
+    box.appendChild(img);
+    box.addEventListener("click", close);
+    document.body.appendChild(box);
+    document.body.classList.add("lightbox-open");
+  }
+  links.forEach(function (a) { a.addEventListener("click", function (e) { open(a, e); }); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+})();

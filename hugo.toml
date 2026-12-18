@@ -33,6 +33,8 @@ buildFuture = true        # show announced programmes whose dates are still ahea
 [params]
   description = "An institution for education and research in the Bharatiya vidyas."
   email = "sarvajnatma@gmail.com"
+  # Colour palette: "green-blue" (default) or "gold-red"
+  palette = "green-blue"
   # Razorpay payment pages
   razorpayPaymentPage = "https://rzp.io/rzp/yIkBFJUj"        # general donations
   razorpayShibiramPage = "https://rzp.io/rzp/1bU4c0G"        # Vaidika Vijnana Shibiram, Dec 2026

@@ -36,7 +36,7 @@ page refreshes by itself. Press `Ctrl+C` in the terminal to stop.
 | `hugo.toml`            | Site settings: languages, menu order, e-mail, donation link       |
 | `i18n/sa.toml` etc.    | Menu labels and small interface words in each language            |
 | `assets/css/main.css`  | Colours, fonts and layout (colours are at the top)                |
-| `static/`              | Fonts, emblem, favicon — copied to the site as they are           |
+| `static/`              | Fonts, logo (`logo.jpg`, `emblem.jpg`), favicon — copied as is    |
 | `layouts/`             | Page templates (rarely needs touching)                            |
 
 **The three languages are linked by folder name.** `content/sa/about/index.md`,
@@ -63,6 +63,44 @@ for a list.
 ---
 
 ## 3. Common tasks
+
+### Correct some wording
+
+1. Find the page: the web address tells you the file. For example
+   `https://sarvajnatma.github.io/ta/about/` is `content/ta/about/index.md`,
+   and the Samskritam home page `/` is `content/sa/_index.md`. Programme pages
+   are in `content/<language>/programmes/<folder>/index.md`.
+   Menu names and small words like "Upcoming" are in `i18n/sa.toml`,
+   `i18n/ta.toml`, `i18n/en.toml`. The site name and tagline of each language
+   are in `hugo.toml` under `[languages.sa]` etc.
+2. Open the file in any plain-text editor (for example `gedit`), change the
+   text, save. Keep the lines between `---` at the top intact apart from the
+   words inside quotes.
+3. Run `hugo server` in the website folder and look at <http://localhost:1313>
+   to check it (press Ctrl+C to stop).
+4. Publish: `git add .` then `git commit -m "Correct wording"` then `git push`.
+
+Tip: the **search** box on the site (or `grep -rn "some words" content`)
+quickly finds which file holds a sentence.
+
+### Colour palette
+
+The site has two palettes: **green-blue** (default) and **gold-red**. To switch,
+change one line in `hugo.toml`:
+
+```toml
+  palette = "green-blue"   # or "gold-red"
+```
+
+Both have light and dark versions. The colour values themselves are at the top
+of `assets/css/main.css`.
+
+### Logo
+
+`static/logo.jpg` is the full painting; `static/emblem.jpg` (320 px) is shown
+round in the header and on the home page; `static/favicon.png` and
+`static/apple-touch-icon.png` are the small browser icons. To change the logo,
+replace these files with new versions of the same names and sizes.
 
 ### Add a research article
 1. Make a new folder, e.g. `content/en/research/articles/vedic-accents/`.

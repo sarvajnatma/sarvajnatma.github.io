@@ -3,31 +3,61 @@
    Colours are set once here as variables; light and dark themes below.
    ===================================================================== */
 
-/* ---------- Colour palettes ---------- */
+/* ---------- Colour palettes ----------
+   Two palettes: "green-blue" (default) and "gold-red".
+   Chosen in hugo.toml with  params.palette = "green-blue"  or  "gold-red".
+   Each palette has a light and a dark version (auto-switch).            */
+
+/* Green-blue — light (default) */
 :root {
+  --bg: #eef4f2;          /* sea mist */
+  --surface: #fbfdfc;
+  --text: #1b2a2c;        /* deep slate ink */
+  --muted: #55686a;
+  --accent: #1f5c96;      /* peacock blue: links, normal highlight */
+  --accent-2: #2e7a3c;    /* leaf green: special highlight */
+  --special: var(--accent-2);   /* buttons, badges, active menu, headings */
+  --heading: #276633;
+  --line: #d2e0dc;
+  --shadow: 0 1px 2px rgba(20, 50, 55, .06), 0 4px 16px rgba(20, 50, 55, .05);
+  color-scheme: light;
+}
+/* Gold-red — light */
+:root[data-palette="gold-red"] {
   --bg: #f7f2e7;          /* parchment */
   --surface: #fffcf5;
   --text: #2b241d;        /* ink */
   --muted: #6b5e50;
   --accent: #8c2f1b;      /* kumkum / deep maroon */
   --accent-2: #9a6d1f;    /* antique gold */
+  --special: var(--accent);
+  --heading: var(--text);
   --line: #e0d5bf;
   --shadow: 0 1px 2px rgba(60, 40, 20, .06), 0 4px 16px rgba(60, 40, 20, .05);
-  color-scheme: light;
 }
+
+/* Dark versions: used when the visitor's device is dark (auto) or chosen */
 @media (prefers-color-scheme: dark) {
   :root[data-theme="auto"] {
-    --bg: #15120f; --surface: #1e1a15; --text: #ebe3d3; --muted: #a89a86;
-    --accent: #e3a35f; --accent-2: #cfae6a; --line: #383028;
+    --bg: #0f1718; --surface: #162123; --text: #e1ebe8; --muted: #93a7a5;
+    --accent: #86b9ea; --accent-2: #86d095; --heading: #9fdbab; --line: #29393b;
     --shadow: 0 1px 2px rgba(0,0,0,.3), 0 4px 16px rgba(0,0,0,.25);
     color-scheme: dark;
   }
+  :root[data-theme="auto"][data-palette="gold-red"] {
+    --bg: #15120f; --surface: #1e1a15; --text: #ebe3d3; --muted: #a89a86;
+    --accent: #e3a35f; --accent-2: #cfae6a; --line: #383028; --heading: var(--text);
+  }
 }
 :root[data-theme="dark"] {
-  --bg: #15120f; --surface: #1e1a15; --text: #ebe3d3; --muted: #a89a86;
-  --accent: #e3a35f; --accent-2: #cfae6a; --line: #383028;
+  --bg: #0f1718; --surface: #162123; --text: #e1ebe8; --muted: #93a7a5;
+  --accent: #86b9ea; --accent-2: #86d095; --heading: #9fdbab; --line: #29393b;
   --shadow: 0 1px 2px rgba(0,0,0,.3), 0 4px 16px rgba(0,0,0,.25);
   color-scheme: dark;
+}
+:root[data-theme="dark"][data-palette="gold-red"] {
+  --bg: #15120f; --surface: #1e1a15; --text: #ebe3d3; --muted: #a89a86;
+  --accent: #e3a35f; --accent-2: #cfae6a; --line: #383028; --heading: var(--text);
 }
 
 /* ---------- Typography ----------
@@ -66,13 +96,13 @@ a:hover { text-decoration-thickness: 2px; }
 .prose img { max-width: 100%; height: auto; }
 
 /* ---------- Header ---------- */
-.site-header { border-bottom: 1px solid var(--line); background: var(--surface); }
+.site-header { border-top: 4px solid var(--accent-2); border-bottom: 1px solid var(--line); background: var(--surface); }
 .masthead {
   max-width: 64rem; margin: 0 auto; padding: 1rem 1.25rem .6rem;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem;
 }
 .brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; color: var(--text); }
-.emblem { flex: none; }
+.emblem { flex: none; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
 .brand-text { display: flex; flex-direction: column; }
 .brand-name { font-size: 1.35rem; font-weight: 600; letter-spacing: .01em; }
 .brand-tagline { font-size: .85rem; color: var(--muted); }
@@ -102,7 +132,7 @@ a:hover { text-decoration-thickness: 2px; }
   border-bottom: 2px solid transparent; font-size: .98rem;
 }
 .site-nav a:hover { color: var(--accent); }
-.site-nav a[aria-current] { color: var(--accent); border-bottom-color: var(--accent-2); }
+.site-nav a[aria-current] { color: var(--special); border-bottom-color: var(--accent-2); }
 .nav-search { margin-left: auto; }
 .nav-toggle { display: none; }
 
@@ -121,6 +151,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* ---------- Home ---------- */
 .hero { text-align: center; padding: 2.2rem 0 1rem; }
+.hero-emblem { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid var(--surface); box-shadow: 0 0 0 1px var(--accent-2), var(--shadow); }
 .hero h1 { font-size: 2.4rem; margin-bottom: .1em; }
 .hero .tagline { color: var(--muted); font-size: 1.1rem; margin-top: 0; }
 .hero::after {
@@ -170,7 +201,7 @@ blockquote.verse { text-align: center; border: 0; background: none; font-size: 1
 .trustee h3 { margin: 0; }
 .trustee .role { color: var(--muted); margin: .1rem 0 .5rem; }
 .button {
-  display: inline-block; background: var(--accent); color: var(--bg); text-decoration: none;
+  display: inline-block; background: var(--special); color: var(--bg); text-decoration: none;
   padding: .55rem 1.3rem; border-radius: 4px; font-weight: 600;
 }
 .button[aria-disabled="true"] { opacity: .5; pointer-events: none; }
@@ -204,7 +235,10 @@ th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid var(--
   body { background: #fff; color: #000; }
 }
 .badge {
-  background: var(--accent); color: var(--bg); border-radius: 3px;
+  background: var(--special); color: var(--bg); border-radius: 3px;
   padding: 0 .5em; font-size: .85em; font-weight: 600;
 }
 .footer-policies { font-size: .82rem; }
+
+/* Section headings inside pages take the heading colour */
+.prose h2, .listing h2, .recent h2 { color: var(--heading); }

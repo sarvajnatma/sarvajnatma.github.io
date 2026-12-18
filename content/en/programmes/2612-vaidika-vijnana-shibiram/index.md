@@ -24,6 +24,87 @@ These will be taught in an easy and engaging way, mainly for students aged 11 to
 
 We request Veda Pāṭhaśālā administrators and adhyāpakas to send their students to benefit from the programme. Adhyāpakas are also most welcome to attend, to learn these subjects and pass them on.
 
+## Schedule
+
+Times are as planned and may be adjusted.
+
+### Ekādaśī (20 December) · Bhānu-vāsara
+
+**Forenoon – Jagadguru Śrī Ānandajñānendra Sarasvatī session**
+
+| Time | Session | By |
+|---|---|---|
+| 08:30 | Guru-vandanam, introductory speeches |  |
+| 09:00 | Bhāratīya Vijñāna: general introduction | Anaadi Foundation |
+| 10:15 | Break |  |
+| 10:30 | Basic concepts of Āyurveda | Anaadi Foundation |
+| 11:45 | Mādhyāhnikam, bhojanam |  |
+
+**Afternoon – Jagadguru Śrī Kaivalyānandendra Sarasvatī session**
+
+| Time | Session | By |
+|---|---|---|
+| 14:00 | Introduction to Chandaḥśāstra | Sarvajñātma Pratiṣṭhānam |
+| 15:15 | Break |  |
+| 15:30 | Introduction to Bhāratīya Jyautiṣa | Anaadi Foundation |
+| 16:45 | Break |  |
+| 17:00 | Bhāratīya games / exercise |  |
+| 18:00 | Sandhyā anuṣṭhānam, Viṣṇu-sahasranāmam |  |
+| 19:00 | Simple nāma-saṅkīrtanam for students | Dr R. Sundararaman, Mudikoṇḍān |
+
+### Dvādaśī (21 December) · Indu-vāsara
+
+**Forenoon – Jagadguru Śrī Kṛpā Śaṅkarendra Sarasvatī session**
+
+| Time | Session | By |
+|---|---|---|
+| 06:00 | Sandhyā anuṣṭhānam, pārāyaṇam |  |
+| 07:00 | Yogābhyāsa |  |
+| 08:15 | Break |  |
+| 09:00 | The Sun and Dik-nirṇaya (finding directions) | Sarvajñātma Pratiṣṭhānam |
+| 10:15 | Break |  |
+| 10:30 | Basic concepts of Bhāratīya Gaṇita | Anaadi Foundation |
+| 11:45 | Mādhyāhnikam, bhojanam |  |
+
+**Afternoon – Jagadguru Śrī Viśvarūpa Sureśvarendra Sarasvatī session**
+
+| Time | Session | By |
+|---|---|---|
+| 14:00 | Dik-nirṇaya (conclusion) | Sarvajñātma Pratiṣṭhānam |
+| 14:30 | Basics of Pañcāṅgas | Anaadi Foundation |
+| 15:30 | Break |  |
+| 15:45 | Importance of Vaidika dina-caryā (daily routine) | Anaadi Foundation |
+| 16:45 | Break |  |
+| 17:00 | Bhāratīya games / exercise |  |
+| 18:00 | Sandhyā anuṣṭhānam, Viṣṇu-sahasranāmam |  |
+| 19:00 | Stotras composed by Śrī Bhagavatpāda | Brahmaśrī Śrīrāma Śāstrī, Tillaisthānam |
+
+### Trayodaśī (22 December) · Bhauma-vāsara · Uttarāyaṇa puṇya-kāla day
+
+**Forenoon – Jagadguru Śrī Śivānanda Cidghanendra Sarasvatī session**
+
+| Time | Session | By |
+|---|---|---|
+| 06:00 | Sandhyā anuṣṭhānam, pārāyaṇam |  |
+| 06:45 | Yogābhyāsa |  |
+| 08:00 | Conclusion of Uttarāyaṇa Sūrya-pūjā |  |
+| 08:30 | Break |  |
+| 09:00 | Pramāṇa-vicāra | Anaadi Foundation |
+| 10:15 | Break |  |
+| 10:30 | Bhadra-gaṇitam and more | Anaadi Foundation |
+| 11:45 | Mādhyāhnikam, bhojanam |  |
+
+**Afternoon – Jagadguru Śrī Sārvabhauma Candraśekharendra Sarasvatī session**
+
+| Time | Session | By |
+|---|---|---|
+| 14:00 | Ārogyam and pañca-kośa development | Anaadi Foundation |
+| 15:15 | Break |  |
+| 15:30 | Valedictory, distribution of certificates | Sarvajñātma Pratiṣṭhānam |
+| 16:45 | Break |  |
+| 17:00 | Programme concludes |  |
+
+
 We request the āstika public devoted to Sanātana Dharma and the Vedas to [support this programme](/en/donate/), which is essential to developing Veda-vidyā as a many-sided education, and thereby gain immeasurable puṇya.
 
 {{< donate-button label="Donate to the Śibiram" page="razorpayShibiramPage" >}}

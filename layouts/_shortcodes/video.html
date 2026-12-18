@@ -1,0 +1,2 @@
+{{/* Usage: {{< video id="YOUTUBE_ID" >}} or with part="1" — link to one YouTube video */}}
+<a class="video-link" href="https://www.youtube.com/watch?v={{ .Get "id" }}" target="_blank" rel="noopener">▶ {{ i18n "watch" }}{{ with .Get "part" }} {{ . }}{{ end }}</a>

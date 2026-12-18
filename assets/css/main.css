@@ -242,3 +242,6 @@ th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid var(--
 
 /* Section headings inside pages take the heading colour */
 .prose h2, .listing h2, .recent h2 { color: var(--heading); }
+
+/* Link to a single video next to a session */
+.video-link { white-space: nowrap; font-size: .9em; margin-left: .4em; }

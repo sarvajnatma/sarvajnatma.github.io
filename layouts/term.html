@@ -1,0 +1,6 @@
+{{ define "main" }}
+<div class="prose"><h1>{{ i18n "topics" }}: {{ .Title }}</h1></div>
+<section class="listing">
+  {{ range .Pages }}{{ partial "card.html" . }}{{ end }}
+</section>
+{{ end }}

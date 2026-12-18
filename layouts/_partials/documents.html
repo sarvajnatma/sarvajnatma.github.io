@@ -1,0 +1,13 @@
+{{/* Lists any PDF (or other document) files kept beside the page in its folder. */}}
+{{ $docs := .Resources.Match "**.pdf" }}
+{{ with $docs }}
+<section class="documents">
+  <h2>{{ i18n "documents" }}</h2>
+  <ul>
+    {{ range . }}
+    <li><a href="{{ .RelPermalink }}" download>{{ with .Params.title }}{{ . }}{{ else }}{{ .Name | path.Base }}{{ end }}</a>
+      <span class="doc-meta">PDF · {{ div (len .Content) 1024 | lang.FormatNumber 0 }} KB</span></li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}

@@ -1,0 +1,11 @@
+{{/* Language switcher: links to the same page in each language when it exists,
+     otherwise to that language's home page. */}}
+<ul class="langs" aria-label="{{ i18n "languages" }}">
+  {{ $page := . }}
+  {{ range site.Home.AllTranslations }}
+    {{ $lang := .Language.Lang }}
+    {{ $target := .RelPermalink }}
+    {{ range $page.AllTranslations }}{{ if eq .Language.Lang $lang }}{{ $target = .RelPermalink }}{{ end }}{{ end }}
+    <li><a lang="{{ $lang }}" hreflang="{{ $lang }}" href="{{ $target }}"{{ if eq $lang site.Language.Lang }} aria-current="true"{{ end }}>{{ .Site.Params.langLabel }}</a></li>
+  {{ end }}
+</ul>

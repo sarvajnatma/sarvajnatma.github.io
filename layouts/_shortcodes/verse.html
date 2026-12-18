@@ -1,0 +1,2 @@
+{{/* Usage: {{< verse >}} lines of a śloka {{< /verse >}} — preserves line breaks */}}
+<blockquote class="verse">{{ .Inner | strings.TrimSpace | htmlEscape | replaceRE "\n" "<br>" | safeHTML }}</blockquote>

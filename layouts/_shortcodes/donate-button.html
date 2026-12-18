@@ -1,0 +1,8 @@
+{{/* Usage: {{< donate-button label="…" >}} — general donation page
+          {{< donate-button label="…" page="razorpayShibiramPage" >}} — another link from [params] in hugo.toml */}}
+{{ $url := index site.Params (lower (.Get "page" | default "razorpayPaymentPage")) }}
+{{ with $url }}
+<p><a class="button" href="{{ . }}" rel="noopener" target="_blank">{{ $.Get "label" }}</a></p>
+{{ else }}
+<p><span class="button" aria-disabled="true">{{ .Get "label" }}</span></p>
+{{ end }}

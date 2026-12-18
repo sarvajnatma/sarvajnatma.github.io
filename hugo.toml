@@ -1,0 +1,101 @@
+# =====================================================================
+#  Sarvajnatma Pratishthanam — Hugo site configuration
+#  सर्वज्ञात्मप्रतिष्ठानम् · ஸர்வஜ்ஞாத்ம ப்ரதிஷ்டானம்
+# =====================================================================
+
+# Where the site lives. For now it is served at sarvajnatma.github.io.
+# When sarvajnatma.in is ready, swap the two lines below (and see README §4).
+baseURL = "https://sarvajnatma.github.io/"
+# baseURL = "https://sarvajnatma.in/"
+title = "Sarvajnatma Pratishthanam"
+
+# Samskritam is the primary language: it lives at the site root (/),
+# Tamil at /ta/ and English at /en/.
+defaultContentLanguage = "sa"
+defaultContentLanguageInSubdir = false
+
+enableRobotsTXT = true
+buildFuture = true        # show announced programmes whose dates are still ahead
+
+[pagination]
+  pagerSize = 20
+
+[markup.goldmark.renderer]
+  unsafe = true            # allow raw HTML inside Markdown when needed
+
+[taxonomies]
+  topic = "topics"         # subject tags for research articles
+
+# Home page also produces a small JSON index used by the search box.
+[outputs]
+  home = ["html", "rss", "json"]
+
+[params]
+  description = "An institution for education and research in the Bharatiya vidyas."
+  email = "sarvajnatma@gmail.com"
+  # Razorpay payment pages
+  razorpayPaymentPage = "https://rzp.io/rzp/yIkBFJUj"        # general donations
+  razorpayShibiramPage = "https://rzp.io/rzp/1bU4c0G"        # Vaidika Vijnana Shibiram, Dec 2026
+
+# ---------------------------------------------------------------------
+#  Languages
+# ---------------------------------------------------------------------
+[languages]
+
+  [languages.sa]
+    weight = 1
+    title = "सर्वज्ञात्मप्रतिष्ठानम्"
+    contentDir = "content/sa"
+    [languages.sa.params]
+      langLabel = "संस्कृतम्"
+      tagline = "भारतीयविद्यानाम् अध्ययनाय अनुसन्धानाय च"
+
+  [languages.ta]
+    weight = 2
+    title = "ஸர்வஜ்ஞாத்ம ப்ரதிஷ்டானம்"
+    contentDir = "content/ta"
+    [languages.ta.params]
+      langLabel = "தமிழ்"
+      tagline = "பாரதீய வித்யைகளின் கல்விக்கும் ஆய்வுக்கும்"
+
+  [languages.en]
+    weight = 3
+    title = "Sarvajñātma Pratiṣṭhānam"
+    contentDir = "content/en"
+    [languages.en.params]
+      langLabel = "English"
+      tagline = "For education and research in the Bhāratīya vidyās"
+
+# ---------------------------------------------------------------------
+#  Main menu (same order in every language; labels come from i18n/*.toml)
+# ---------------------------------------------------------------------
+[[menus.main]]
+  identifier = "about"
+  pageRef = "/about"
+  weight = 10
+[[menus.main]]
+  identifier = "research"
+  pageRef = "/research"
+  weight = 20
+[[menus.main]]
+  identifier = "programmes"
+  pageRef = "/programmes"
+  weight = 30
+# Prachāra / Outreach is hidden for now. To bring it back, remove the
+# "build" lines from content/*/prachara/_index.md and un-comment these:
+# [[menus.main]]
+#   identifier = "prachara"
+#   pageRef = "/prachara"
+#   weight = 40
+[[menus.main]]
+  identifier = "trustees"
+  pageRef = "/trustees"
+  weight = 50
+[[menus.main]]
+  identifier = "donate"
+  pageRef = "/donate"
+  weight = 60
+[[menus.main]]
+  identifier = "contact"
+  pageRef = "/contact"
+  weight = 70

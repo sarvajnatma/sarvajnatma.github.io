@@ -1,0 +1,17 @@
+---
+title: "Sarvajñātma Pratiṣṭhānam"
+pillars:
+  - title: "About the Pratiṣṭhānam"
+    link: "/about/"
+    text: "Its origin and aims."
+  - title: "Educational Programmes"
+    link: "/programmes/"
+    text: "The upcoming Vaidika Vijñāna Śibiram and past programmes."
+  - title: "Donate"
+    link: "/donate/"
+    text: "Support the work of the Pratiṣṭhānam."
+---
+
+Sarvajñātma Pratiṣṭhānam is an institution dedicated to the development of education and research in the Bhāratīya vidyās. Supporting the traditional institutions that preserve the vidyās, and researching the lesser-known and more intricate among them, are the two pillars of our work.
+
+[About the Pratiṣṭhānam →](/en/about/)

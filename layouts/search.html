@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="prose">
+  <h1>{{ .Title }}</h1>
+  <form class="search-form" role="search" onsubmit="return false">
+    <input id="search-input" type="search" placeholder="{{ i18n "searchPlaceholder" }}" autocomplete="off"
+      data-index="{{ "index.json" | relLangURL }}" data-empty="{{ i18n "searchNoResults" }}" autofocus>
+  </form>
+  <ol id="search-results" class="search-results"></ol>
+</div>
+{{ end }}

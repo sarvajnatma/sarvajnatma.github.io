@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /programmes/2505-vaidika-samskriti-shibiram/
 title: "वैदिकसंस्कृतिशिबिरम् — १"
 date: 2025-05-23
 when: "विश्वावसुसंवत्सरे वृषभमासे ९–११ · २०२५ मे २३–२५"

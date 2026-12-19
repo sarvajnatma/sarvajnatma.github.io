@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /programmes/
 title: "शिक्षणकार्यक्रमाः"
 weight: 30
 ---

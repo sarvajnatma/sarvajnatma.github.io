@@ -9,10 +9,10 @@ baseURL = "https://sarvajnatma.github.io/"
 # baseURL = "https://sarvajnatma.in/"
 title = "Sarvajnatma Pratishthanam"
 
-# Samskritam is the primary language: it lives at the site root (/),
-# Tamil at /ta/ and English at /en/.
+# Samskritam is the primary and default language, listed first; every language,
+# including Samskritam, lives under its own tag: /sa/, /ta/, /en/. The bare root / redirects to /sa/.
 defaultContentLanguage = "sa"
-defaultContentLanguageInSubdir = false
+defaultContentLanguageInSubdir = true
 
 enableRobotsTXT = true
 buildFuture = true        # show announced programmes whose dates are still ahead

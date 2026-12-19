@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /contact/
 title: "सम्पर्कः"
 weight: 70
 ---

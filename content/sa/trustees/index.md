@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /trustees/
 title: "न्यासिनः"
 weight: 50
 ---

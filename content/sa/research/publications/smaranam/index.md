@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /research/publications/smaranam/
 title: "श्रीसर्वज्ञात्मस्मरणम्"
 date: 2025-05-25
 when: "आराधना · विश्वावसुसंवत्सरे वृषभमासे ११ · २०२५ मे २५"

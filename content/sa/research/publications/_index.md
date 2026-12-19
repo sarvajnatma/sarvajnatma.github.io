@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /research/publications/
 title: "प्रकाशनानि"
 weight: 2
 ---

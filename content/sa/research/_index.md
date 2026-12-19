@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /research/
 title: "अनुसन्धानं प्रकाशनानि च"
 weight: 20
 ---

@@ -1,4 +1,6 @@
 ---
+aliases:
+  - /about/
 title: "प्रतिष्ठानपरिचयः"
 weight: 10
 ---

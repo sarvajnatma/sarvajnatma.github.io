@@ -11,9 +11,9 @@ weight: 60
 
 <!-- Retire this ongoing-programme donation (and the Razorpay page for the 2612 Shibiram, params.razorpayShibiramPage) around 2027-01-15. -->
 
-## आगामि — वैदिकविज्ञानशिबिरम्, डिसेम्बर् २०२६
+## आगामि — वैदिकविज्ञानशिबिरम्, डिसम्बर् २०२६
 
-जम्बुकेश्वरे २०२६ डिसेम्बर् २०–२२ दिनाङ्केषु भविष्यते प्रथमाय [वैदिकविज्ञानशिबिराय](/sa/education/2612-vaidika-vijnana-shibiram/) साहाय्यं कर्तुम् —
+जम्बुकेश्वरे २०२६ डिसम्बर् २०–२२ दिनाङ्केषु भविष्यते प्रथमाय [वैदिकविज्ञानशिबिराय](/sa/education/2612-vaidika-vijnana-shibiram/) साहाय्यं कर्तुम् —
 
 {{< donate-button label="शिबिराय दानं क्रियताम्" page="razorpayShibiramPage" >}}
 

@@ -20,9 +20,14 @@
     <ul id="nav-list">
       {{ $current := . }}
       <li><a href="{{ site.Home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ i18n "home" }}</a></li>
+      {{/* Resolve each entry's pageRef in the CURRENT language's site, so the
+           nav keeps the language chosen in the switcher. */}}
       {{ range site.Menus.main }}
-      {{ $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }}
-      <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ i18n .Identifier | default .Name }}</a></li>
+      {{ $entry := . }}
+      {{ with site.GetPage $entry.PageRef }}
+      {{ $active := or (eq $current .) ($current.IsDescendant .) }}
+      <li><a href="{{ .RelPermalink }}"{{ if $active }} aria-current="page"{{ end }}>{{ i18n $entry.Identifier | default $entry.Name }}</a></li>
+      {{ end }}
       {{ end }}
       <li class="nav-search"><a href="{{ "search/" | relLangURL }}">{{ i18n "search" }}</a></li>
     </ul>

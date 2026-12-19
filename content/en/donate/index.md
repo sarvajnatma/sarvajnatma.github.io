@@ -11,7 +11,7 @@ Donations to Sarvajñātma Pratiṣṭhānam are eligible for tax deduction unde
 
 ## Upcoming: Vaidika Vijñāna Śibiram, December 2026
 
-To support the first [Vaidika Vijñāna Śibiram](/en/programmes/2612-vaidika-vijnana-shibiram/) for Veda Pāṭhaśālā students at Tiruvānaikkā, 20–22 December 2026:
+To support the first [Vaidika Vijñāna Śibiram](/en/education/2612-vaidika-vijnana-shibiram/) for Veda Pāṭhaśālā students at Tiruvānaikkā, 20–22 December 2026:
 
 {{< donate-button label="Donate to the Śibiram" page="razorpayShibiramPage" >}}
 

@@ -1,6 +1,6 @@
 ---
-aliases:
-  - /programmes/
+aliases: # legacy-redirect
+  - /programmes/ # legacy-redirect
 title: "शिक्षणकार्यक्रमाः"
 weight: 30
 ---

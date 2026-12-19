@@ -1,7 +1,7 @@
 # Sarvajñātma Pratiṣṭhānam — website
 
 Source of **sarvajnatma.in**, built with [Hugo](https://gohugo.io).
-Languages: Samskritam (site root `/`), Tamil (`/ta/`), English (`/en/`).
+Languages: Samskritam (`/sa/`), Tamil (`/ta/`), English (`/en/`). The bare root `/` redirects to `/sa/`.
 
 ---
 
@@ -69,7 +69,7 @@ for a list.
 1. Find the page: the web address tells you the file. For example
    `https://sarvajnatma.github.io/ta/about/` is `content/ta/about/index.md`,
    and the Samskritam home page `/` is `content/sa/_index.md`. Programme pages
-   are in `content/<language>/programmes/<folder>/index.md`.
+   are in `content/<language>/education/<folder>/index.md`.
    Menu names and small words like "Upcoming" are in `i18n/sa.toml`,
    `i18n/ta.toml`, `i18n/en.toml`. The site name and tagline of each language
    are in `hugo.toml` under `[languages.sa]` etc.
@@ -110,7 +110,7 @@ replace these files with new versions of the same names and sizes.
 4. For the same article in Tamil or Samskritam, make a folder with the
    **same name** under `content/ta/...` or `content/sa/...`.
 
-Publications (`research/publications/`), programmes (`programmes/`) and
+Publications (`research/publications/`), programmes (`education/`) and
 prachāra items (`prachara/`) work exactly the same way. A whole new group, e.g.
 `research/jyautisha/`, only needs a folder with an `_index.md` giving its title.
 
@@ -142,7 +142,7 @@ published yet. To publish one, delete the `build:` lines at the top of its
 un-comment its menu entry in `hugo.toml`.
 
 ### Programme announcements
-Each programme is a folder under `content/*/programmes/`, named by year and
+Each programme is a folder under `content/*/education/`, named by year and
 month (e.g. `2612-vaidika-vijnana-shibiram`). The header can carry
 `when:` (dates as they should be shown), `venue:` and `upcoming: true`
 (shows an *Upcoming* badge; remove it once the programme is over).
@@ -156,8 +156,20 @@ link defined under `[params]` in `hugo.toml`.
 `content/en/terms/`, `privacy/` and `refunds/` are the pages Razorpay asks
 for. They are drafts: please have them checked by the trustees.
 
+### Old-URL redirects (remove about 2027-02-19)
+
+Until December 2026 Samskritam pages lived at the site root (`/programmes/...`)
+and the programmes section was called `programmes` in every language. The old
+links were widely shared, so each moved page keeps an `aliases:` entry in its
+front matter (marked with `# legacy-redirect`) that redirects the old URL to
+the new one. After about two months (around **2027-02-19**) remove them all:
+
+    sh scripts/remove-legacy-redirects.sh
+
+then run `hugo --gc` to check, and commit.
+
 ### Obsolete folders (safe to delete)
-`content/*/programmes/vijnana-shibiram/` and
+`content/*/education/vijnana-shibiram/` and
 `content/en/research/articles/sample-article/` are left over from the first
 draft and are switched off; delete them when convenient.
 

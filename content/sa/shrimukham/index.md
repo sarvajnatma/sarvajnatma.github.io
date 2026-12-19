@@ -1,6 +1,6 @@
 ---
-aliases:
-  - /shrimukham/
+aliases: # legacy-redirect
+  - /shrimukham/ # legacy-redirect
 title: "जगद्गुरूणां श्रीमुखम्"
 description: "श्रीकाञ्चीकामकोटिपीठाधिपतीनाम् अनुग्रहः"
 weight: 11

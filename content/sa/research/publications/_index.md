@@ -1,6 +1,6 @@
 ---
-aliases:
-  - /research/publications/
+aliases: # legacy-redirect
+  - /research/publications/ # legacy-redirect
 title: "प्रकाशनानि"
 weight: 2
 ---

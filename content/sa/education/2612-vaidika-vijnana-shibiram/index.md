@@ -1,6 +1,6 @@
 ---
-aliases:
-  - /programmes/2612-vaidika-vijnana-shibiram/
+aliases: # legacy-redirect
+  - /programmes/2612-vaidika-vijnana-shibiram/ # legacy-redirect
 title: "वैदिकविज्ञानशिबिरम् — १"
 date: 2026-12-20
 when: "पराभवसंवत्सरे धनुर्मासे ५–७ · २०२६ डिसेम्बर् २०–२२"

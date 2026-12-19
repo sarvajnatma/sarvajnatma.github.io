@@ -5,7 +5,7 @@ pillars:
     link: "/about/"
     text: "उद्भवः, उद्देश्यानि च।"
   - title: "शिक्षणकार्यक्रमाः"
-    link: "/programmes/"
+    link: "/education/"
     text: "आगामि वैदिकविज्ञानशिबिरम्, पूर्वकार्यक्रमाश्च।"
   - title: "दानम्"
     link: "/donate/"

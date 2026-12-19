@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect
+  - /ta/programmes/ # legacy-redirect
 title: "கல்வித் திட்டங்கள்"
 weight: 30
 ---

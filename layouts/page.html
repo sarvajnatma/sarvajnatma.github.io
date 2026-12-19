@@ -3,7 +3,7 @@
   <header class="page-head">
     <h1>{{ .Title }}</h1>
     {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
-    {{ if in (slice "research" "programmes" "prachara") .Section }}{{ partial "meta.html" . }}{{ end }}
+    {{ if in (slice "research" "education" "prachara") .Section }}{{ partial "meta.html" . }}{{ end }}
   </header>
   {{ partial "placeholder.html" . }}
   {{ .Content }}

@@ -19,7 +19,7 @@
   {{ end }}
 </section>
 
-{{ $recent := where (where site.RegularPages "Section" "in" (slice "research" "programmes" "prachara")) "Params.placeholder" "!=" true }}
+{{ $recent := where (where site.RegularPages "Section" "in" (slice "research" "education" "prachara")) "Params.placeholder" "!=" true }}
 {{ with first 5 $recent }}
 <section class="recent">
   <h2>{{ i18n "recent" }}</h2>

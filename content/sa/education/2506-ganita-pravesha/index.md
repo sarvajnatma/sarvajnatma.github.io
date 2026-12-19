@@ -1,6 +1,6 @@
 ---
-aliases:
-  - /programmes/2506-ganita-pravesha/
+aliases: # legacy-redirect
+  - /programmes/2506-ganita-pravesha/ # legacy-redirect
 title: "भारतीयगणितप्रवेशवर्गाः — १"
 date: 2025-06-09
 when: "विश्वावसुसंवत्सरे ज्येष्ठशुक्लत्रयोदशीतः · २०२५ जून् ९ तः"

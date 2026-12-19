@@ -5,7 +5,7 @@ pillars:
     link: "/about/"
     text: "Its origin and aims."
   - title: "Educational Programmes"
-    link: "/programmes/"
+    link: "/education/"
     text: "The upcoming Vaidika Vijñāna Śibiram and past programmes."
   - title: "Donate"
     link: "/donate/"

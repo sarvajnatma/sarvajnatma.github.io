@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect
+  - /en/programmes/2505-vaidika-samskriti-shibiram/ # legacy-redirect
 title: "Vaidika Saṃskṛti Śibiram #1"
 date: 2025-05-23
 when: "Viśvāvasu Vṛṣabha 9–11 · 23–25 May 2025"

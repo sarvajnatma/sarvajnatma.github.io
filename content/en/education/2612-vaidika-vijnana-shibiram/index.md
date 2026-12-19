@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect
+  - /en/programmes/2612-vaidika-vijnana-shibiram/ # legacy-redirect
 title: "Vaidika Vijñāna Śibiram #1"
 date: 2026-12-20
 when: "Parābhava Dhanus 5–7 · 20–22 December 2026"

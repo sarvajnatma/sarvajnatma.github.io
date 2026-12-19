@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect
+  - /ta/programmes/2505-vaidika-samskriti-shibiram/ # legacy-redirect
 title: "வைதிக ஸம்ஸ்க்ருதி ஶிபிரம் #1"
 date: 2025-05-23
 when: "விஶ்வாவஸு ௵ வைகாசி ௴ 9~11 ௳ · 2025 மே 23–25"

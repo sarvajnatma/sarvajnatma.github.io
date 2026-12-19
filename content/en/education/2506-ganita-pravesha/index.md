@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect
+  - /en/programmes/2506-ganita-pravesha/ # legacy-redirect
 title: "Bhāratīya Gaṇita Praveśa Classes #1"
 date: 2025-06-09
 when: "From Viśvāvasu Jyeṣṭha Śukla Trayodaśī · from 9 June 2025"

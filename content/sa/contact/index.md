@@ -1,6 +1,6 @@
 ---
-aliases:
-  - /contact/
+aliases: # legacy-redirect
+  - /contact/ # legacy-redirect
 title: "सम्पर्कः"
 weight: 70
 ---

@@ -74,8 +74,8 @@ buildFuture = true        # show announced programmes whose dates are still ahea
 # Top level: Home (added by the header partial), Education, Research, About, Donate.
 # Trustees and Contact are children of About (shown as a submenu).
 [[menus.main]]
-  identifier = "programmes"
-  pageRef = "/programmes"
+  identifier = "education"
+  pageRef = "/education"
   weight = 10
 [[menus.main]]
   identifier = "research"

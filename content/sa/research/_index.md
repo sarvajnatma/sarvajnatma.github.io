@@ -1,6 +1,6 @@
 ---
-aliases:
-  - /research/
+aliases: # legacy-redirect
+  - /research/ # legacy-redirect
 title: "अनुसन्धानं प्रकाशनानि च"
 weight: 20
 ---

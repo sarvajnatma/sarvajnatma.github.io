@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect
+  - /ta/programmes/2506-ganita-pravesha/ # legacy-redirect
 title: "பாரதீய கணித ப்ரவேஶ வகுப்புகள் #1"
 date: 2025-06-09
 when: "விஶ்வாவஸு ௵ ஜ்யைஷ்ட ஶுக்ல த்ரயோதஶி முதல் · 2025 ஜூன் 9 முதல்"

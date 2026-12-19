@@ -5,7 +5,7 @@ pillars:
     link: "/about/"
     text: "தோற்றமும் நோக்கங்களும்."
   - title: "கல்வித் திட்டங்கள்"
-    link: "/programmes/"
+    link: "/education/"
     text: "வரவிருக்கும் வைதிக விஜ்ஞான ஶிபிரமும் முந்தைய நிகழ்ச்சிகளும்."
   - title: "நன்கொடை"
     link: "/donate/"

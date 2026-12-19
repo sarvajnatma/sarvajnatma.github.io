@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect
+  - /ta/programmes/2612-vaidika-vijnana-shibiram/ # legacy-redirect
 title: "வைதிக விஜ்ஞான ஶிபிரம் #1"
 date: 2026-12-20
 when: "பராபவ ௵ மார்கழி ௴ 5~7 ௳ · 2026 டிச 20–22"

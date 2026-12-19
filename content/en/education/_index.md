@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect
+  - /en/programmes/ # legacy-redirect
 title: "Educational Programmes"
 weight: 30
 ---

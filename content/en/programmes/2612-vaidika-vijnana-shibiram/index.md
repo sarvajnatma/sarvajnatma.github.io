@@ -48,7 +48,7 @@ Times are as planned and may be adjusted.
 | 15:15 | Break |  |
 | 15:30 | Introduction to Bhāratīya Jyautiṣa | Anaadi Foundation |
 | 16:45 | Break |  |
-| 17:00 | Bhāratīya games / exercise |  |
+| 17:00 | Bhāratīya games / exercise | Anaadi Foundation |
 | 18:00 | Sandhyā anuṣṭhānam, Viṣṇu-sahasranāmam |  |
 | 19:00 | Simple nāma-saṅkīrtanam for students | Dr R. Sundararaman, Mudikoṇḍān |
 
@@ -75,7 +75,7 @@ Times are as planned and may be adjusted.
 | 15:30 | Break |  |
 | 15:45 | Importance of Vaidika dina-caryā (daily routine) | Anaadi Foundation |
 | 16:45 | Break |  |
-| 17:00 | Bhāratīya games / exercise |  |
+| 17:00 | Bhāratīya games / exercise | Anaadi Foundation |
 | 18:00 | Sandhyā anuṣṭhānam, Viṣṇu-sahasranāmam |  |
 | 19:00 | Stotras composed by Śrī Bhagavatpāda | Brahmaśrī Śrīrāma Śāstrī, Tillaisthānam |
 

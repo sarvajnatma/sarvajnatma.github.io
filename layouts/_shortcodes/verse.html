@@ -1,2 +1,2 @@
-{{/* Usage: {{< verse >}} lines of a śloka {{< /verse >}} — preserves line breaks */}}
-<blockquote class="verse">{{ .Inner | strings.TrimSpace | htmlEscape | replaceRE "\n" "<br>" | safeHTML }}</blockquote>
+{{/* Usage: {{< verse >}} lines of a śloka {{< /verse >}} — preserves line breaks; **text** becomes bold */}}
+<blockquote class="verse">{{ .Inner | strings.TrimSpace | htmlEscape | replaceRE `\*\*(.+?)\*\*` "<strong>$1</strong>" | replaceRE "\n" "<br>" | safeHTML }}</blockquote>

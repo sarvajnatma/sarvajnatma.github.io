@@ -5,7 +5,7 @@ when: "Viśvāvasu Vṛṣabha 9–11 · 23–25 May 2025"
 venue: "Śrī Śaṅkara Maṭham, Kumbakonam"
 ---
 
-Under the guidance of the Jagadguru Śaṅkarācāryas of the Śrī Kāñcī Kāmakoṭi Mūlāmnāya Sarvajña Pīṭham, the first *Vaidika Saṃskṛti Śibiram* for Veda Pāṭhaśālā students was held at our Śrī Śaṅkara Maṭham, Kumbakonam, in view of the Ārādhanā Tithi of Pūjyaśrī Sarvajñātma Śrīcaraṇa.
+Under the guidance of the Jagadguru Śaṅkarācāryas of the Śrī Kāñcī Kāmakoṭi Mūlāmnāya Sarvajña Pīṭham, the first **Vaidika Saṃskṛti Śibiram** for Veda Pāṭhaśālā students was held at our **Śrī Śaṅkara Maṭham, Kumbakonam**, **in view of the Ārādhanā Tithi of Pūjyaśrī Sarvajñātma Śrīcaraṇa**.
 
 ## Videos
 

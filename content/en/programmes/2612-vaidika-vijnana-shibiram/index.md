@@ -7,7 +7,7 @@ subtitle: "Academic collaboration: Anaadi Foundation"
 upcoming: true
 ---
 
-With the anugraha of the Jagadguru Śaṅkarācāryas, the first *Vaidika Vijñāna Śibiram* for Veda Pāṭhaśālā students will be held at our Śrī Kāmakoṭi Pīṭham's Śaṅkara Maṭham in the puṇya-kṣetram of Tiruvānaikkā, from Parābhava Dhanus 5 to 7 (20–22 December 2026), coinciding with the Uttarāyaṇa puṇya-kāla (Dhanus 7 = 22 December).
+With the anugraha of the Jagadguru Śaṅkarācāryas, the first **Vaidika Vijñāna Śibiram** for Veda Pāṭhaśālā students will be held at our **Śrī Kāmakoṭi Pīṭham's Śaṅkara Maṭham in the puṇya-kṣetram of Tiruvānaikkā**, from Parābhava Dhanus 5 to 7 (**20–22 December 2026**), **coinciding with the Uttarāyaṇa puṇya-kāla** (Dhanus 7 = 22 December).
 
 For the *pañca-kośa* development of the students, activity-based classes will be held in:
 
@@ -22,7 +22,7 @@ For the *pañca-kośa* development of the students, activity-based classes will 
 
 These will be taught in an easy and engaging way, mainly for students aged 11 to 14.
 
-We request Veda Pāṭhaśālā administrators and adhyāpakas to send their students to benefit from the programme. Adhyāpakas are also most welcome to attend, to learn these subjects and pass them on.
+We request Veda Pāṭhaśālā administrators and adhyāpakas to send their students to benefit from the programme. **Adhyāpakas are also most welcome to attend, to learn these subjects and pass them on.**
 
 ## Schedule
 

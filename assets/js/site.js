@@ -26,6 +26,18 @@
     document.getElementById("nav-list").classList.toggle("open", !open);
   });
 
+  // ---- Submenu toggle (About) ----
+  document.querySelectorAll(".sub-toggle").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var open = b.getAttribute("aria-expanded") === "true";
+      b.setAttribute("aria-expanded", String(!open));
+      b.parentNode.classList.toggle("open", !open);
+    });
+    b.parentNode.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { b.setAttribute("aria-expanded", "false"); b.parentNode.classList.remove("open"); b.focus(); }
+    });
+  });
+
   // ---- Search ----
   var input = document.getElementById("search-input");
   if (!input) return;

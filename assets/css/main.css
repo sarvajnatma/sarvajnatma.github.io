@@ -134,6 +134,20 @@ a:hover { text-decoration-thickness: 2px; }
 .site-nav a:hover { color: var(--accent); }
 .site-nav a[aria-current] { color: var(--special); border-bottom-color: var(--accent-2); }
 .nav-search { margin-left: auto; }
+/* About submenu: dropdown on wide screens (hover, focus or toggle button), inline list on narrow ones */
+.has-sub { position: relative; }
+.has-sub > a { display: inline-block; }
+.has-sub.has-current > a { color: var(--special); border-bottom-color: var(--accent-2); }
+.sub-toggle { background: none; border: 0; padding: 0 .1rem 0 .25rem; font: inherit; color: inherit; cursor: pointer; }
+.sub-toggle:hover { color: var(--accent); }
+.site-nav .submenu { display: none; }
+@media not all and (max-width: 46rem) {
+  .site-nav .submenu {
+    position: absolute; z-index: 20; left: 0; top: 100%; min-width: 11rem; flex-direction: column; gap: 0;
+    background: var(--surface); border: 1px solid var(--line); padding: .3rem .9rem; box-shadow: 0 4px 10px rgba(0,0,0,.12);
+  }
+  .has-sub:hover > .submenu, .has-sub:focus-within > .submenu, .has-sub.open > .submenu { display: flex; }
+}
 .nav-toggle { display: none; }
 
 @media (max-width: 46rem) {
@@ -258,3 +272,9 @@ th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid var(--
 }
 .lightbox img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
 body.lightbox-open { overflow: hidden; }
+
+@media (max-width: 46rem) {
+  .sub-toggle { display: none; }
+  .site-nav .submenu { display: block; padding-left: 1rem; }
+  .site-nav .submenu a { padding: .3rem 0; }
+}

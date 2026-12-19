@@ -26,7 +26,24 @@
       {{ $entry := . }}
       {{ with site.GetPage $entry.PageRef }}
       {{ $active := or (eq $current .) ($current.IsDescendant .) }}
+      {{ $childActive := false }}
+      {{ range $entry.Children }}{{ with site.GetPage .PageRef }}{{ if or (eq $current .) ($current.IsDescendant .) }}{{ $childActive = true }}{{ end }}{{ end }}{{ end }}
+      {{ if $entry.HasChildren }}
+      <li class="has-sub{{ if $childActive }} has-current{{ end }}">
+        <a href="{{ .RelPermalink }}"{{ if $active }} aria-current="page"{{ end }}>{{ i18n $entry.Identifier | default $entry.Name }}</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-label="{{ i18n $entry.Identifier | default $entry.Name }}: {{ i18n "submenu" }}"><span aria-hidden="true">▾</span></button>
+        <ul class="submenu">
+          {{ range $entry.Children }}
+          {{ $child := . }}
+          {{ with site.GetPage $child.PageRef }}
+          <li><a href="{{ .RelPermalink }}"{{ if or (eq $current .) ($current.IsDescendant .) }} aria-current="page"{{ end }}>{{ i18n $child.Identifier | default $child.Name }}</a></li>
+          {{ end }}
+          {{ end }}
+        </ul>
+      </li>
+      {{ else }}
       <li><a href="{{ .RelPermalink }}"{{ if $active }} aria-current="page"{{ end }}>{{ i18n $entry.Identifier | default $entry.Name }}</a></li>
+      {{ end }}
       {{ end }}
       {{ end }}
       <li class="nav-search"><a href="{{ "search/" | relLangURL }}">{{ i18n "search" }}</a></li>

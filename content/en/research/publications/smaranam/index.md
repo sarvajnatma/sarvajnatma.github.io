@@ -15,7 +15,3 @@ Of His śiṣyas, Śrī Bhagavatpāda ordained Śrī Sureśvara, who was senior 
 It is fitting that Śrī Sarvajñātmā was so named, since Śrī Bhagavatpāda took Him as śiṣya when He ascended the Sarvajña Pīṭham at Kāñcīpuram. Under Śrī Sureśvarācārya, as Śrī Bhagavatpāda had ordered, He completed His vidyābhyāsa and shone as a great yogīśvara, and He reigned as the third Jagadguru of the Śrī Kāmakoṭi Pīṭham after Śrī Bhagavatpāda and Śrī Sureśvarācārya.
 
 Let us do anusandhāna of the verses of the pramāṇa texts on the caritra of Śrī Sarvajñātmendra Sarasvatī Śrīcaraṇa, and of some parts of the works composed by Him, and become worthy of Guru Anugraha!
-
-## Read the full text
-
-[Śrī Sarvajñātma Smaraṇam at vdspsabha.org](https://vdspsabha.org/sarvajnatma-smaranam)

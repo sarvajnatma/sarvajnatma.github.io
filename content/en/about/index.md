@@ -7,13 +7,21 @@ Sarvajñātma Pratiṣṭhānam is an institution dedicated to the development o
 
 {{< pagelink ref="shrimukham" label="Jagadguru's Shrimukham" >}}
 
+*Jaya Jaya Śaṅkara Hara Hara Śaṅkara*
+
+## Introduction
+
+In the vidyābhyāsa system of our Sanātana Vaidika Dharma Sampradāya, along with the adhyayana of the śabda rūpa of the source text, the **Vedas**, to understand their artha and abide by them, **it is necessary to acquire saṃskāras from various vidyās such as śāstras, purāṇas etc.** It is also necessary to intellectually do research in these vidyās with a traditional outlook and open mind to bring out the tattvas contained herein.
+
 ## Origin
 
-Sarvajñātma Pratiṣṭhānam was founded in the year of the 2500th Ārādhanā of Śrī Śaṅkara Bhagavatpāda (Kalyabda 5126, CE 2024), with the blessings of Jagadguru Śrī Śaṅkara Vijayendra Sarasvatī Śaṅkarācārya Śrīcaraṇa. It is named after Śrī Sarvajñātmendra Sarasvatī Śrīcaraṇa, the third Pīṭhādhipati of the Śrī Kāñcī Kāmakoṭi Mūlāmnāya Sarvajña Pīṭham.
+With the goals of this vidyābhivṛddhi, research etc., in the year of the 2500th Ārādhanā of Śrī Śaṅkara Bhagavatpāda (Kalyabda 5126, CE 2024), the institution **“Sarvajñātma Pratiṣṭhānam” was created**, **with the blessings of Jagadguru Śrī Śaṅkara Vijayendra Sarasvatī Śaṅkarācārya Śrīcaraṇa**. It is named after Śrī Sarvajñātmendra Sarasvatī Śrīcaraṇa, the third Pīṭhādhipati of the Śrī Kāñcī Kāmakoṭi Mūlāmnāya Sarvajña Pīṭham.
 
-When Śrīmad Ādya Śaṅkara Bhagavatpāda ascended the Sarvajña Pīṭham at Kāñcīpuram, Śrī Sarvajñātma Śrīcaraṇa, then a boy of seven named Mahādeva, debated with Him for three days and pleased Him, and so became His śiṣya. It is deeply moving that the Bhagavatpāda, in the position of Jagadguru, honoured even a child for his learning, debated with him, and lovingly accepted him as His disciple.
+When Śrīmad Ādya Śaṅkara Bhagavatpāda ascended the Sarvajña Pīṭham at Kāñcīpuram, Śrī Sarvajñātma Śrīcaraṇa, then a boy of seven named Mahādeva, debated with Him for three days and pleased Him, and so **became His śiṣya**. It is deeply moving that the Bhagavatpāda, in the position of Jagadguru, honoured even a child for his learning, debated with him, and lovingly accepted him as His disciple.
 
-Through the blessings of this Ācārya, named Sarvajñātmā on the occasion of the Sarvajña Pīṭhārohaṇa by the Bhagavatpāda, the abode of all knowledge of Śruti, Smṛti and Purāṇa, may the children of the Veda attain all vidyās!
+**Through the blessings of this Ācārya, named Sarvajñātmā by the Bhagavatpāda, the abode of all knowledge** of Śruti, Smṛti and Purāṇa etc., on the occasion of the Sarvajña Pīṭhārohaṇa, may the children of the Veda attain all vidyās!
+
+May our Sanātana Vaidika (Hindu) Dharma grow more and more!
 
 ## Education
 

@@ -27,7 +27,7 @@ Recordings of the sessions are available on YouTube. Each session below has a �
 
 ### Ekādaśī, 23 May (Friday)
 
-**Forenoon — Jagadguru Śrī Śaṅkara Bhagavatpāda Session**
+{{< session >}}Forenoon — Jagadguru Śrī Śaṅkara Bhagavatpāda Session{{< /session >}}
 
 | | | |
 |---|---|---|
@@ -36,7 +36,7 @@ Recordings of the sessions are available on YouTube. Each session below has a �
 | 10:00 | Yoga for a peaceful life {{< video id="NKeEfYOmd6I" >}} | Śrī Gaṇesan, Yoga Instructor, Kumbakonam |
 | 11:00 | Āyurveda for daily life {{< video id="7qb0ahgODp0" >}} | Vaidyā Ānandi Jayagopāl, Chennai |
 
-**Afternoon — Jagadguru Śrī Sureśvarācārya Session**
+{{< session >}}Afternoon — Jagadguru Śrī Sureśvarācārya Session{{< /session >}}
 
 | | | |
 |---|---|---|
@@ -47,7 +47,7 @@ Recordings of the sessions are available on YouTube. Each session below has a �
 
 ### Dvādaśī, 24 May (Saturday)
 
-**Forenoon — Jagadguru Śrī Sarvajñātmendra Sarasvatī Session**
+{{< session >}}Forenoon — Jagadguru Śrī Sarvajñātmendra Sarasvatī Session{{< /session >}}
 
 | | | |
 |---|---|---|
@@ -55,7 +55,7 @@ Recordings of the sessions are available on YouTube. Each session below has a �
 | 10:00 | Vidura Nīti — Part 1 {{< video id="O3vmhgw75SQ" >}} | Brahmaśrī Subrahmaṇya Ghanapāṭhī, Tiruvānaikkā |
 | 11:00 | Some interesting stories from the Veda — Part 1 {{< video id="AGG9OVY15AY" >}} | Brahmaśrī Gurunātha Ghanapāṭhī, Govindapuram |
 
-**Afternoon — Jagadguru Śrī Satyabodhendra Sarasvatī Session**
+{{< session >}}Afternoon — Jagadguru Śrī Satyabodhendra Sarasvatī Session{{< /session >}}
 
 | | | |
 |---|---|---|
@@ -66,7 +66,7 @@ Recordings of the sessions are available on YouTube. Each session below has a �
 
 ### Trayodaśī, 25 May (Sunday) — Śrī Sarvajñātma Ārādhanā Day
 
-**Forenoon — Jagadguru Śrī Jñānānandendra Sarasvatī Session**
+{{< session >}}Forenoon — Jagadguru Śrī Jñānānandendra Sarasvatī Session{{< /session >}}
 
 | | | |
 |---|---|---|
@@ -74,7 +74,7 @@ Recordings of the sessions are available on YouTube. Each session below has a �
 | 10:00 | “Maitrīṃ bhajata” — friendly behaviour | Dr S. Bṛndā, Tañjāvūr |
 | 11:00 | An introduction to kṣetra-māhātmyas {{< video id="Qmd5zpH-jZ4" >}} | Brahmaśrī Nidhīśvara Śrautī, Tiruviḍaimarudūr |
 
-**Afternoon — Jagadguru Śrī Śuddhānandendra Sarasvatī Session**
+{{< session >}}Afternoon — Jagadguru Śrī Śuddhānandendra Sarasvatī Session{{< /session >}}
 
 | | | |
 |---|---|---|

@@ -30,7 +30,7 @@ Times are as planned and may be adjusted.
 
 ### Ekādaśī (20 December) · Bhānu-vāsara
 
-**Forenoon – Jagadguru Śrī Ānandajñānendra Sarasvatī session**
+{{< session >}}Forenoon – Jagadguru Śrī Ānandajñānendra Sarasvatī session{{< /session >}}
 
 | Time | Session | By |
 |---|---|---|
@@ -40,7 +40,7 @@ Times are as planned and may be adjusted.
 | 10:30 | Basic concepts of Āyurveda | Anaadi Foundation |
 | 11:45 | Mādhyāhnikam, bhojanam |  |
 
-**Afternoon – Jagadguru Śrī Kaivalyānandendra Sarasvatī session**
+{{< session >}}Afternoon – Jagadguru Śrī Kaivalyānandendra Sarasvatī session{{< /session >}}
 
 | Time | Session | By |
 |---|---|---|
@@ -54,7 +54,7 @@ Times are as planned and may be adjusted.
 
 ### Dvādaśī (21 December) · Indu-vāsara
 
-**Forenoon – Jagadguru Śrī Kṛpā Śaṅkarendra Sarasvatī session**
+{{< session >}}Forenoon – Jagadguru Śrī Kṛpā Śaṅkarendra Sarasvatī session{{< /session >}}
 
 | Time | Session | By |
 |---|---|---|
@@ -66,7 +66,7 @@ Times are as planned and may be adjusted.
 | 10:30 | Basic concepts of Bhāratīya Gaṇita | Anaadi Foundation |
 | 11:45 | Mādhyāhnikam, bhojanam |  |
 
-**Afternoon – Jagadguru Śrī Viśvarūpa Sureśvarendra Sarasvatī session**
+{{< session >}}Afternoon – Jagadguru Śrī Viśvarūpa Sureśvarendra Sarasvatī session{{< /session >}}
 
 | Time | Session | By |
 |---|---|---|
@@ -81,7 +81,7 @@ Times are as planned and may be adjusted.
 
 ### Trayodaśī (22 December) · Bhauma-vāsara · Uttarāyaṇa puṇya-kāla day
 
-**Forenoon – Jagadguru Śrī Śivānanda Cidghanendra Sarasvatī session**
+{{< session >}}Forenoon – Jagadguru Śrī Śivānanda Cidghanendra Sarasvatī session{{< /session >}}
 
 | Time | Session | By |
 |---|---|---|
@@ -94,7 +94,7 @@ Times are as planned and may be adjusted.
 | 10:30 | Bhadra-gaṇitam and more | Anaadi Foundation |
 | 11:45 | Mādhyāhnikam, bhojanam |  |
 
-**Afternoon – Jagadguru Śrī Sārvabhauma Candraśekharendra Sarasvatī session**
+{{< session >}}Afternoon – Jagadguru Śrī Sārvabhauma Candraśekharendra Sarasvatī session{{< /session >}}
 
 | Time | Session | By |
 |---|---|---|

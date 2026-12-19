@@ -202,6 +202,7 @@ blockquote {
   margin: 1.5rem 0; padding: .2rem 1.2rem; border-left: 3px solid var(--accent-2);
   color: var(--text); background: var(--surface);
 }
+p.session { color: var(--accent); }
 blockquote.verse { text-align: center; border: 0; background: none; font-size: 1.08em; }
 .documents ul { list-style: none; padding: 0; }
 .documents li { padding: .4rem 0; border-bottom: 1px dotted var(--line); }

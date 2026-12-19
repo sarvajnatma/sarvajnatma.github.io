@@ -199,11 +199,11 @@ a:hover { text-decoration-thickness: 2px; }
   padding: .4rem .8rem; font-size: .9rem;
 }
 blockquote {
-  margin: 1.5rem 0; padding: .2rem 1.2rem; border-left: 3px solid var(--accent-2);
+  margin: 1.5rem 0; padding: .2rem 1.2rem; border-left: 3px solid var(--accent);
   color: var(--text); background: var(--surface);
 }
 p.session { color: var(--accent); }
-blockquote.verse { text-align: center; border: 0; background: none; font-size: 1.08em; }
+blockquote.verse { text-align: center; border-left-color: var(--accent-2); background: none; font-size: 1.08em; }
 .documents ul { list-style: none; padding: 0; }
 .documents li { padding: .4rem 0; border-bottom: 1px dotted var(--line); }
 .documents li a::before { content: "📄 "; }

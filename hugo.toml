@@ -88,12 +88,12 @@ buildFuture = true        # show announced programmes whose dates are still ahea
 [[menus.main]]
   identifier = "trustees"
   parent = "about"
-  pageRef = "/trustees"
+  pageRef = "/about/trustees"
   weight = 31
 [[menus.main]]
   identifier = "contact"
   parent = "about"
-  pageRef = "/contact"
+  pageRef = "/about/contact"
   weight = 32
 # Prachāra / Outreach is hidden for now. To bring it back, remove the
 # "build" lines from content/*/prachara/_index.md and un-comment these:

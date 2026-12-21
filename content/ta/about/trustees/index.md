@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect-2027-01
+  - /ta/trustees/ # legacy-redirect-2027-01
 title: "அறங்காவலர்கள்"
 weight: 50
 ---

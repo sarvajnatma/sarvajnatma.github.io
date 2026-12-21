@@ -123,7 +123,7 @@ second line
 ```
 
 ### Trustees
-Edit `content/*/trustees/index.md`. Each trustee is one block:
+Edit `content/*/about/trustees/index.md`. Each trustee is one block:
 ```
 {{< trustee name="Name" role="Managing Trustee" photo="name.jpg" >}}
 A few lines about the trustee.
@@ -167,6 +167,18 @@ the new one. After about two months (around **2027-02-19**) remove them all:
     sh scripts/remove-legacy-redirects.sh
 
 then run `hugo --gc` to check, and commit.
+
+### Trustees / Contact old-URL redirects (remove about 2027-01-22)
+
+On 2026-12-21 Trustees and Contact moved under About
+(`/{lang}/about/trustees/`, `/{lang}/about/contact/`). Their old addresses
+(`/{lang}/trustees/`, `/{lang}/contact/`) redirect via aliases marked
+`# legacy-redirect-2027-01`. After about a month (around **2027-01-22**) run:
+
+    sh scripts/remove-legacy-redirects-2027-01.sh
+
+then `hugo --gc`, and commit. (This is separate from the 2027-02-19 batch above;
+each script removes only its own lines.)
 
 ### Obsolete folders (safe to delete)
 `content/*/education/vijnana-shibiram/` and

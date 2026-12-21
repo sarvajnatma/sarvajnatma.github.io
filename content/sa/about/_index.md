@@ -1,6 +1,7 @@
 ---
 aliases: # legacy-redirect
   - /about/ # legacy-redirect
+layout: "page"
 title: "प्रतिष्ठानपरिचयः"
 weight: 10
 ---

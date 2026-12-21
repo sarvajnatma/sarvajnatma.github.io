@@ -1,4 +1,5 @@
 ---
+layout: "page"
 title: "எங்களைப் பற்றி"
 weight: 10
 ---

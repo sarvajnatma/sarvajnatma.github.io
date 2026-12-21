@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect-2027-01
+  - /en/contact/ # legacy-redirect-2027-01
 title: "Contact"
 weight: 70
 ---

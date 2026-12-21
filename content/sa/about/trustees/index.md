@@ -1,5 +1,6 @@
 ---
-aliases: # legacy-redirect
+aliases:
+  - /sa/trustees/ # legacy-redirect-2027-01
   - /trustees/ # legacy-redirect
 title: "न्यासिनः"
 weight: 50

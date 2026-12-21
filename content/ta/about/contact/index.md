@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect-2027-01
+  - /ta/contact/ # legacy-redirect-2027-01
 title: "தொடர்புக்கு"
 weight: 70
 ---

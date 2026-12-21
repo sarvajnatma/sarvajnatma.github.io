@@ -1,4 +1,6 @@
 ---
+aliases: # legacy-redirect-2027-01
+  - /en/trustees/ # legacy-redirect-2027-01
 title: "Trustees"
 weight: 50
 ---

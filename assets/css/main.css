@@ -323,7 +323,7 @@ body.lightbox-open { overflow: hidden; }
 .ayana-card { border: 1px solid var(--sk-line); border-left-width: 8px; border-radius: 6px; padding: .6rem 1rem .8rem; color: var(--sk-ink); }
 .ayana-card h3 { margin: .2rem 0 .4rem; color: var(--sk-red); font-size: 1.15rem; }
 .ayana-card p { margin: .25rem 0; }
-.ayana-card .ev-tamil { color: var(--sk-purple); font-size: .92rem; }
+.ayana-card .ev-saura { color: var(--sk-purple); font-size: .92rem; }
 .ayana-card.ev-yellow { border-left-color: #e0b800; }
 .ayana-card.ev-orange { border-left-color: #d08a2e; }
 .ayana-card.ev-red { border-left-color: #c24f4f; }

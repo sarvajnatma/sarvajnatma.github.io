@@ -3,7 +3,7 @@
 # 2027 June and September events, from the 2027 saṅkramaṇa table.
 # s = sāyana month; d/wd = puṇya-kāla date and weekday; t = transit time (IST)
 # when known; night = prev/next when the transit is in the night before/after d;
-# tm = Tamil-reckoning month, day and nāzhikai-vināzhikai of the transit (sheet only).
+# tm = saura (solar-calendar) month, day and nāzhikai-vināzhikai of the transit (sheet only).
 events:
   - {k: uttarayana_begins,   s: sahasya, d: "2026-12-22", wd: Tue, t: "02:20", night: prev, tm: {m: dhanus, d: "06", n: "49n43"}, c: yellow}
   - {k: vishuva,             s: madhu,   d: "2027-03-21", wd: Sun, t: "01:55", night: prev, tm: {m: mina,   d: "06", n: "48n39"}, c: orange}

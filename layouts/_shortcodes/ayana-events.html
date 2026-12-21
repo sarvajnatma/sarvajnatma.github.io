@@ -6,7 +6,7 @@
   <h3>{{ i18n (printf "ev_%s" $e.k) }}</h3>
   <p class="ev-date">{{ i18n "ev_punya" }}: <strong>{{ $d.Year }} {{ i18n (printf "mon%d" (int $d.Month)) }} {{ $d.Day }}, {{ i18n (printf "wd_%s" (lower $e.wd)) }}</strong></p>
   <p>{{ i18n "ev_sayana" }}: <strong class="em-g">{{ i18n (printf "sy_%s" $e.s) }}</strong>{{ with $e.t }} · {{ i18n "ev_transit" }} <strong>{{ . }}</strong> IST{{ end }}{{ if $e.night }} ({{ if eq $e.night "prev" }}{{ i18n "sk_prev" }}{{ else }}{{ i18n "sk_next" }}{{ end }}){{ end }}</p>
-  {{ with $e.tm }}<p class="ev-tamil">{{ i18n "ev_tamil" }}: {{ printf (i18n "tm_fmt") (i18n (printf "tm_%s" .m)) .d .n }}</p>{{ end }}
+  {{ with $e.tm }}<p class="ev-saura">{{ i18n "ev_saura" }}: {{ printf (i18n "tm_fmt") (i18n (printf "tm_%s" .m)) .d .n }}</p>{{ end }}
 </section>
 {{ end }}
 </div>

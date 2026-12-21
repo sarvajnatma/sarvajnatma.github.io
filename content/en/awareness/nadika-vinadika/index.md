@@ -7,12 +7,13 @@ cssclass: awareness
 authors: ["Shriramana Sharma"]
 ---
 
-When a date is given as, for example, “Dhanus 06th **49n43**”, the part after the day number is a time of day in the traditional system of **nāḍikā** and **vināḍikā**, written *nāḍikā:vināḍikā* (here, 49 nāḍikā and 43 vināḍikā). The day is counted from sunrise.
+When a date is given as, for example, “Dhanus 06th **49n43**”, the part after the day number is a time of day in the traditional system of **nāḍikā** and **vināḍikā**, written *nāḍikā:vināḍikā* (here, 49 nāḍikā and 43 vināḍikā). The day is counted from the start of the Mahākāla day, that is mean sunrise at Ujjayinī (06:26:56 IST): see [Mahākāla Time](../mahakala-time/).
 
 ## Dividing the day
 
-- The day (from one sunrise to the next) is divided into **60 nāḍikā**. The nāḍikā is also called **nāḍī**, **ghaṭikā** or **ghaṭī** (*nāḻikai* in Tamil).
+- The day (from one mean sunrise to the next, in Mahākāla time) is divided into **60 nāḍikā**. The nāḍikā is also called **nāḍī**, **ghaṭikā** or **ghaṭī** (*nāḻikai* in Tamil).
 - Each nāḍikā is divided into **60 vināḍikā**. The vināḍikā is also called **vighaṭikā**, **vighaṭī** or **pala**.
+- Each vināḍikā is divided into **60 tatpara**.
 
 This is the same sexagesimal (base-60) pattern as in hours, minutes and seconds.
 
@@ -24,18 +25,19 @@ A day of 24 hours has 60 nāḍikā, so:
 <table class="sk">
 <thead><tr class="sk-cols"><th>Traditional</th><th>Part of the day</th><th>Clock time</th><th>Sun’s motion (rough)</th></tr></thead>
 <tbody>
-<tr class="sk-row-a"><td class="sk-sy sk-name">1 day (sunrise to sunrise)</td><td>60 nāḍikā</td><td>24 h</td><td>1°</td></tr>
+<tr class="sk-row-a"><td class="sk-sy sk-name">1 day (mean sunrise to mean sunrise)</td><td>60 nāḍikā</td><td>24 h</td><td>1°</td></tr>
 <tr class="sk-row-b"><td class="sk-ni sk-name">1 nāḍikā</td><td>1/60</td><td>24 min</td><td>1′ (arcminute)</td></tr>
 <tr class="sk-row-a"><td class="sk-sy sk-name">2½ nāḍikā</td><td>1/24</td><td>1 h</td><td>2½′</td></tr>
 <tr class="sk-row-b"><td class="sk-ni sk-name">1 vināḍikā</td><td>1/3600</td><td>24 s</td><td>1″ (arcsecond)</td></tr>
 <tr class="sk-row-a"><td class="sk-sy sk-name">2½ vināḍikā</td><td>1/1440</td><td>1 min</td><td>2½″</td></tr>
+<tr class="sk-row-b"><td class="sk-ni sk-name">1 tatpara</td><td>1/216000</td><td>0.4 s</td><td>1/60″</td></tr>
 </tbody>
 </table>
 </div>
 
 To convert, **multiply nāḍikā by 24 to get minutes**, and vināḍikā by 24 to get seconds; the other way, divide minutes or seconds by 24.
 
-- 49n43 is 49 × 24 min + 43 × 24 s = 19 h 36 min + 17 min 12 s = **19 h 53 min 12 s after sunrise**.
+- 49n43 is 49 × 24 min + 43 × 24 s = 19 h 36 min + 17 min 12 s = **19 h 53 min 12 s after the start of the Mahākāla day**. That day starts at 06:26:56 IST, so this is 06:26:56 + 19:53:12 = 02:20:08 IST on the next morning.
 - 1 h 30 min is 90 ÷ 24 = 3.75 nāḍikā, that is **3n45**.
 
 ## Comparison with the Sun’s motion among the stars
@@ -47,4 +49,4 @@ Since 1° = 60′ (arcminutes) = 3600″ (arcseconds), and a day is 60 nāḍik�
 - in **1 nāḍikā** the Sun moves about **1′** (one arcminute);
 - in **1 vināḍikā** the Sun moves about **1″** (one arcsecond).
 
-So the nāḍikā:vināḍikā of a day also roughly tells how far the Sun has moved in the sky of the stars since sunrise, in arcminutes and arcseconds.
+So the nāḍikā:vināḍikā of a day also roughly tells how far the Sun has moved in the sky of the stars since the start of the Mahākāla day, in arcminutes and arcseconds.

@@ -1,0 +1,30 @@
+{{/* Live Mahākāla ↔ IST clock and converter (assets/js/mahakala.js). */}}
+<div class="mk">
+  <div class="mk-now">
+    <div class="mk-panel"><div class="mk-label">{{ i18n "mk_now_nv" }}</div><div class="mk-time" id="mk-nv">--:--:--</div></div>
+    <div class="mk-panel"><div class="mk-label">{{ i18n "mk_now_ist" }}</div><div class="mk-time" id="mk-ist">--:--:--</div></div>
+  </div>
+  <div class="mk-conv">
+    <div class="mk-panel">
+      <h3>{{ i18n "mk_ist_to_nv" }}</h3>
+      <div class="mk-row">
+        <label>{{ i18n "mk_hours" }} (0–23)<input type="number" id="mk-h" min="0" max="23" inputmode="numeric"></label>
+        <label>{{ i18n "mk_minutes" }} (0–59)<input type="number" id="mk-m" min="0" max="59" inputmode="numeric"></label>
+        <label>{{ i18n "mk_seconds" }} (0–59)<input type="number" id="mk-s" min="0" max="59" inputmode="numeric"></label>
+      </div>
+      <button type="button" class="button" id="mk-to-nv">{{ i18n "mk_convert" }}</button>
+      <div class="mk-out" id="mk-to-nv-out" aria-live="polite"></div>
+    </div>
+    <div class="mk-panel">
+      <h3>{{ i18n "mk_nv_to_ist" }}</h3>
+      <div class="mk-row">
+        <label>{{ i18n "mk_nadika" }} (0–59)<input type="number" id="mk-n" min="0" max="59" inputmode="numeric"></label>
+        <label>{{ i18n "mk_vinadi" }} (0–59)<input type="number" id="mk-v" min="0" max="59" inputmode="numeric"></label>
+        <label>{{ i18n "mk_tatpara" }} (0–59)<input type="number" id="mk-t" min="0" max="59" inputmode="numeric"></label>
+      </div>
+      <button type="button" class="button" id="mk-to-ist">{{ i18n "mk_convert" }}</button>
+      <div class="mk-out" id="mk-to-ist-out" aria-live="polite"></div>
+    </div>
+  </div>
+</div>
+{{ with resources.Get "js/mahakala.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}

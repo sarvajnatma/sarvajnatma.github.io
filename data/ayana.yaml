@@ -1,11 +1,11 @@
 # Upcoming ayana and viṣuva events, from the Parābhava-year ayana-viṣuva sheet
-# (input-materials/awareness/ayana-vishuva--5128-parabhava.odt) and, for the
-# 2027 June and September events, from the 2027 saṅkramaṇa table.
+# (input-materials/awareness/ayana-vishuva--5128-parabhava.odt) and, for 2027,
+# from sankramanas-2027-full.txt (times IST; nāḍikā:vināḍikā = Mahākāla time).
 # s = sāyana month; d/wd = puṇya-kāla date and weekday; t = transit time (IST)
 # when known; night = prev/next when the transit is in the night before/after d;
 # tm = saura (solar-calendar) month, day and nāzhikai-vināzhikai of the transit (sheet only).
 events:
   - {k: uttarayana_begins,   s: sahasya, d: "2026-12-22", wd: Tue, t: "02:20", night: prev, tm: {m: dhanus, d: "06", n: "49n43"}, c: yellow}
-  - {k: vishuva,             s: madhu,   d: "2027-03-21", wd: Sun, t: "01:55", night: prev, tm: {m: mina,   d: "06", n: "48n39"}, c: orange}
-  - {k: dakshinayana_begins, s: shuchi,  d: "2027-06-21", wd: Mon, night: next, c: red}
-  - {k: vishuva,             s: isha,    d: "2027-09-23", wd: Thu, t: "11:31", c: orange}
+  - {k: vishuva,             s: madhu,   d: "2027-03-21", wd: Sun, t: "01:54", night: prev, tm: {m: mina,   d: "06", n: "48n39"}, c: orange}
+  - {k: dakshinayana_begins, s: shuchi,  d: "2027-06-21", wd: Mon, t: "19:40", night: next, tm: {m: mithuna, d: "07", n: "33n04"}, c: red}
+  - {k: vishuva,             s: isha,    d: "2027-09-23", wd: Thu, t: "11:31", tm: {m: kanya, d: "07", n: "12n41"}, c: orange}

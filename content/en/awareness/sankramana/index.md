@@ -4,9 +4,10 @@ subtitle: "The 24 saṅkramaṇa-s, December 2026 – December 2027"
 summary: "The twenty-four Sūrya saṅkramaṇa puṇya kāla-s (12 sāyana and 12 nirayana) from Dec 2026 to Dec 2027, with the rules for observing them."
 weight: 20
 cssclass: awareness
+authors: ["Shriramana Sharma"]
 ---
 
-<span class="em-r">CE 2026/7 – Parābhava~Plavaṅga</span>
+<span class="em-r">v5227 – CE 2026/7 – Parābhava~Plavaṅga</span>
 
 The path on the sky in which the graha-s travel is divided into 12 parts. As per the nirayana system of reckoning based on nakṣatra-s, these parts are called rāśi-s. The entry of the graha-s from one of these into another is called nirayana saṅkramaṇa/saṅkrānti (or rāśi peyarchi in Tamil).
 

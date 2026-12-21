@@ -390,3 +390,9 @@ details.sk-about summary { cursor: pointer; font-weight: 700; color: var(--sk-re
 .mk-row input.invalid { border-color: #d33; background: color-mix(in srgb, #d33 18%, var(--bg)); }
 .mk-panel .button { width: 100%; border: 0; cursor: pointer; font: inherit; font-weight: 600; }
 .mk-out { margin-top: .8rem; min-height: 1.6em; text-align: center; font-size: 1.3rem; font-variant-numeric: tabular-nums; color: var(--sk-purple); }
+
+/* Imported article blocks (Nakṣatra Darśaḥ) */
+.prose p.ctr { text-align: center; }
+.prose p.rgt { text-align: right; }
+.prose p.ctr img { max-width: min(100%, 26rem); border-radius: 6px; border: 1px solid var(--line); }
+.nd-banner { width: 100%; height: auto; border-radius: 6px; display: block; margin: 0 0 1rem; }

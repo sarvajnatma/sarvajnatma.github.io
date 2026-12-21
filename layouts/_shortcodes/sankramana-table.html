@@ -1,0 +1,22 @@
+{{/* The 24-saṅkramaṇa table (data/sankramana.yaml), coloured like the source documents. */}}
+{{ $rows := site.Data.sankramana.rows }}
+<div class="sk-wrap" role="region" tabindex="0" aria-label="{{ i18n "sk_table_label" }}">
+<table class="sk">
+  <thead>
+    <tr><th colspan="2" class="sk-blank"></th><th colspan="3" class="sk-red">{{ i18n "sk_sayana" }}</th><th colspan="3" class="sk-red gs">{{ i18n "sk_nirayana" }}</th></tr>
+    <tr class="sk-cols"><th>#</th><th>{{ i18n "sk_type" }}</th><th>{{ i18n "sk_name" }}</th><th>{{ i18n "sk_date" }}</th><th>{{ i18n "sk_time" }}</th><th class="gs">{{ i18n "sk_name" }}</th><th>{{ i18n "sk_date" }}</th><th>{{ i18n "sk_time" }}</th></tr>
+  </thead>
+  <tbody>
+  {{ range $i, $r := $rows }}
+  <tr class="sk-row-{{ if modBool (add $i 1) 2 }}b{{ else }}a{{ end }}">
+    <td>{{ add $i 1 }}</td>
+    <td class="sk-type">{{ i18n (printf "ty_%s" $r.type) }}</td>
+    {{ partial "sk-half.html" (dict "h" $r.s "k" "sy") }}
+    {{ partial "sk-half.html" (dict "h" $r.n "k" "ni") }}
+  </tr>
+  {{ if eq $i 0 }}<tr class="sk-year"><td colspan="8"><strong>{{ i18n "sk_year" }} 2027</strong></td></tr>{{ end }}
+  {{ end }}
+  </tbody>
+</table>
+</div>
+<p class="sk-hint">{{ i18n "sk_scroll" }}</p>

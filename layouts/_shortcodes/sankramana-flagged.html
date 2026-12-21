@@ -1,0 +1,21 @@
+{{/* Per-city detail for the ⚹ and Map rows (data/sankramana.yaml → flagged). */}}
+<div class="sk-wrap" role="region" tabindex="0" aria-label="{{ i18n "sk_map" }}">
+<table class="sk sk-city">
+  <thead>
+    <tr class="sk-cols"><th>{{ i18n "sk_nirayana" }}</th><th>{{ i18n "sk_transit" }}</th>{{ range slice "kolkata" "chennai" "delhi" "mumbai" }}<th>{{ i18n (printf "sk_%s" .) }}</th>{{ end }}</tr>
+  </thead>
+  <tbody>
+  {{ range $i, $f := site.Data.sankramana.flagged }}
+  <tr class="sk-row-{{ if modBool (add $i 1) 2 }}b{{ else }}a{{ end }}">
+    <td class="sk-ni sk-name"><strong>{{ i18n (printf "ni_%s" $f.m) }}</strong>{{ if eq $f.kind "star" }} ⚹{{ else }} – {{ i18n "sk_map" }}{{ end }}</td>
+    {{ $t := time.AsTime $f.transit }}
+    <td class="sk-ni">{{ i18n (printf "mon%d" (int $t.Month)) }} {{ $t.Day }}, <strong>{{ $f.time }}</strong></td>
+    {{ range $f.c }}
+    {{ $p := time.AsTime .p }}
+    <td class="sk-{{ if eq .s "day" }}day{{ else }}night{{ end }}">{{ i18n (printf "sk_%s" .s) }}{{ if .barely }} ({{ i18n "sk_barely" }}){{ end }} → <strong>{{ i18n (printf "mon%d" (int $p.Month)) }} {{ $p.Day }}, {{ i18n (printf "wd_%s" (lower .wd)) }}</strong></td>
+    {{ end }}
+  </tr>
+  {{ end }}
+  </tbody>
+</table>
+</div>

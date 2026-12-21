@@ -1,0 +1,2 @@
+{{/* Usage: {{< pending-link >}} or {{< pending-link label="Map" >}} — the saṅkramaṇa map placeholder (see partial). */}}
+{{ partial "pending-link.html" (dict "label" (.Get "label" | default (i18n "sk_map")) "url" site.Data.sankramana.map_url) }}

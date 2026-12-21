@@ -1,0 +1,6 @@
+{{/* A link whose target is not ready yet. Pass the label and the URL ("" = pending).
+     Pending: muted dashed element, focusable so the tooltip also works by tap/keyboard.
+     To publish a map, set map_url in data/sankramana.yaml (one place). */}}
+{{- $label := .label -}}{{- $url := .url -}}
+{{- if $url -}}<a href="{{ $url }}" target="_blank" rel="noopener">{{ $label }}</a>
+{{- else -}}<span class="pending-link" tabindex="0" role="link" aria-disabled="true" aria-description="{{ i18n "pending_map" }}" data-tip="{{ i18n "pending_map" }}">{{ $label }}</span>{{- end -}}

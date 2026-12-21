@@ -1,0 +1,19 @@
+{{/* Saṅkalpa names for the 24 saṅkramaṇa-s: "<event>-सङ्क्रमण-पुण्य-काले" (names from data/sankramana.yaml → deva). */}}
+{{ $deva := site.Data.sankramana.deva }}
+{{ $sa := eq site.Language.Lang "sa" }}
+<div class="sk-wrap" role="region" tabindex="0" aria-label="{{ i18n "sk_sankalpa_label" }}">
+<table class="sk sk-sankalpa">
+  <thead>
+    <tr><th colspan="1" class="sk-blank"></th><th class="sk-red">{{ i18n "sk_sayana" }}</th><th class="sk-red gs">{{ i18n "sk_nirayana" }}</th></tr>
+  </thead>
+  <tbody>
+  {{ range $i, $r := site.Data.sankramana.rows }}
+  <tr class="sk-row-{{ if modBool (add $i 1) 2 }}b{{ else }}a{{ end }}">
+    <td>{{ add $i 1 }}</td>
+    <td class="sk-sy" lang="sa"><strong>{{ index $deva $r.type }}-सङ्क्रमण-पुण्य-काले</strong>{{ if not $sa }}<br><span class="sk-tr" lang="{{ site.Language.Lang }}">{{ i18n (printf "sv_%s" $r.type) }}{{ i18n "sv_suffix" }}</span>{{ end }}</td>
+    <td class="sk-ni gs" lang="sa"><strong>{{ index $deva $r.n.m }}-सङ्क्रमण-पुण्य-काले</strong>{{ if not $sa }}<br><span class="sk-tr" lang="{{ site.Language.Lang }}">{{ i18n (printf "sv_%s" $r.n.m) }}{{ i18n "sv_suffix" }}</span>{{ end }}</td>
+  </tr>
+  {{ end }}
+  </tbody>
+</table>
+</div>

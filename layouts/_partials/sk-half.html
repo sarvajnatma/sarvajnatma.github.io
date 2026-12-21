@@ -1,0 +1,9 @@
+{{/* Three cells (name, date, time) of one half of a saṅkramaṇa row; a "map" half is name + one double-width cell. Args: h, k (sy|ni) */}}
+{{- $h := .h -}}{{- $k := .k -}}
+<td class="sk-{{ $k }} sk-name{{ if eq $k "ni" }} gs{{ end }}"><strong>{{ i18n (printf "%s_%s" $k $h.m) }}</strong></td>
+{{ if eq $h.t "map" -}}
+<td class="sk-{{ $k }}" colspan="2">{{ partial "sk-date.html" (dict "d" $h.d "wd" $h.wd "y" $h.y) }} – {{ partial "pending-link.html" (dict "label" (i18n "sk_map") "url" site.Data.sankramana.map_url) }}</td>
+{{- else -}}
+<td class="sk-{{ $k }}">{{ partial "sk-date.html" (dict "d" $h.d "wd" $h.wd "y" $h.y) }}</td>
+<td class="sk-{{ $k }}">{{ if eq $h.t "prev" }}{{ i18n "sk_prev" }}{{ else if eq $h.t "next" }}{{ i18n "sk_next" }}{{ else }}{{ $h.t }}{{ if $h.star }} <a class="sk-star" href="#sk-flagged" aria-label="⚹">⚹</a>{{ end }}{{ end }}</td>
+{{- end }}

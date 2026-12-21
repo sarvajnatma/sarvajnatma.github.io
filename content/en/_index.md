@@ -1,6 +1,9 @@
 ---
 title: "Sarvajñātma Pratiṣṭhānam"
 pillars:
+  - title: "Awareness"
+    link: "/awareness/"
+    text: "Ayana, viṣuva and saṅkramaṇa puṇya kāla-s."
   - title: "About the Pratiṣṭhānam"
     link: "/about/"
     text: "Its origin and aims."

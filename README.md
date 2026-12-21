@@ -110,8 +110,8 @@ replace these files with new versions of the same names and sizes.
 4. For the same article in Tamil or Samskritam, make a folder with the
    **same name** under `content/ta/...` or `content/sa/...`.
 
-Publications (`research/publications/`), programmes (`education/`) and
-prachāra items (`prachara/`) work exactly the same way. A whole new group, e.g.
+Publications (`research/publications/`) and programmes (`education/`)
+work exactly the same way. A whole new group, e.g.
 `research/jyautisha/`, only needs a folder with an `_index.md` giving its title.
 
 ### Set a verse apart
@@ -136,10 +136,8 @@ In `hugo.toml`, under `[params]`, set `email` and, once the payment page
 exists, `razorpayPaymentPage`. The Donate button becomes active by itself.
 
 ### Hidden sections
-*Prachāra & Outreach* and the *Research Articles* archive are kept but not
-published yet. To publish one, delete the `build:` lines at the top of its
-`_index.md` (for Prachāra also the `cascade:` lines), and for Prachāra
-un-comment its menu entry in `hugo.toml`.
+The *Research Articles* archive is kept but not published yet. To publish it,
+delete the `build:` lines at the top of its `_index.md`.
 
 ### Programme announcements
 Each programme is a folder under `content/*/education/`, named by year and
@@ -258,3 +256,12 @@ Self-hosted in `static/fonts/` (all under the SIL Open Font License):
 - **Libertinus Serif** — Latin. This is the maintained continuation of Linux
   Libertine and looks the same. If a visitor has Linux Libertine installed,
   their copy is used instead.
+
+### Awareness: saṅkramaṇa tables and the map
+The *Awareness* section (`content/*/awareness/`) draws its tables from data
+files, so sa, ta and en always agree: `data/sankramana.yaml` (the 24
+saṅkramaṇa-s, flagged-row detail per city, Devanagari saṅkalpa names) and
+`data/ayana.yaml` (the four ayana/viṣuva cards). Names, weekdays and months
+are translated in `i18n/*.toml`. When the saṅkramaṇa map is ready, set
+`map_url` in `data/sankramana.yaml`: the "Map" placeholder (hover/focus
+tooltip "pending") then becomes a real link everywhere.

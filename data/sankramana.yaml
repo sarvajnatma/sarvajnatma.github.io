@@ -1,0 +1,80 @@
+# Sūrya saṅkramaṇa puṇya-kāla table, Dec 2026 – Dec 2027.
+# Source: input-materials/awareness/sankramanas-2027.tsv (+ handover .md).
+# s = sāyana half, n = nirayana half. d = puṇya-kāla date, wd = weekday as given.
+# t = "HH:MM" | prev | next | map ; star = true for the ⚹ marker ; y = show year.
+# A "map" half has d and wd as two-item lists (the puṇya date differs by city).
+rows:
+  - type: uttarayana
+    s: {m: sahasya,  d: "2026-12-22", wd: Tue, t: prev, y: true}
+    n: {m: makara,   d: "2027-01-15", wd: Fri, t: prev, y: true}
+  - type: vishnupadi
+    s: {m: tapas,    d: "2027-01-20", wd: Wed, t: "12:59"}
+    n: {m: kumbha,   d: "2027-02-13", wd: Sat, t: "09:50"}
+  - type: shadashiti
+    s: {m: tapasya,  d: "2027-02-19", wd: Fri, t: prev}
+    n: {m: mina,     d: "2027-03-15", wd: Mon, t: "06:44", star: true}
+  - type: vishuva
+    s: {m: madhu,    d: "2027-03-21", wd: Sun, t: prev}
+    n: {m: mesha,    d: "2027-04-14", wd: Wed, t: "15:13"}
+  - type: vishnupadi
+    s: {m: madhava,  d: "2027-04-20", wd: Tue, t: "12:47"}
+    n: {m: vrishabha, d: "2027-05-15", wd: Sat, t: "12:03"}
+  - type: shadashiti
+    s: {m: shukra,   d: "2027-05-21", wd: Fri, t: "11:48"}
+    n: {m: mithuna,  d: "2027-06-15", wd: Tue, t: "18:35", star: true}
+  - type: dakshinayana
+    s: {m: shuchi,   d: "2027-06-21", wd: Mon, t: next}
+    n: {m: karkata,  d: ["2027-07-16", "2027-07-17"], wd: [Fri, Sat], t: map}
+  - type: vishnupadi
+    s: {m: nabhas,   d: "2027-07-23", wd: Fri, t: "06:34"}
+    n: {m: simha,    d: "2027-08-17", wd: Tue, t: "13:45"}
+  - type: shadashiti
+    s: {m: nabhasya, d: "2027-08-23", wd: Mon, t: "13:44"}
+    n: {m: kanya,    d: "2027-09-17", wd: Fri, t: "13:39"}
+  - type: vishuva
+    s: {m: isha,     d: "2027-09-23", wd: Thu, t: "11:31"}
+    n: {m: tula,     d: "2027-10-18", wd: Mon, t: prev}
+  - type: vishnupadi
+    s: {m: urja,     d: "2027-10-23", wd: Sat, t: next}
+    n: {m: vrishchika, d: "2027-11-17", wd: Wed, t: prev}
+  - type: shadashiti
+    s: {m: sahas,    d: "2027-11-22", wd: Mon, t: next}
+    n: {m: dhanus,   d: "2027-12-16", wd: Thu, t: "16:12"}
+
+# Per-city detail for the flagged rows (handover §4). s = day|night ; p = puṇya date.
+flagged:
+  - {m: mina, kind: star, transit: "2027-03-15", time: "06:44",
+     c: [{city: kolkata, s: day, p: "2027-03-15", wd: Mon}, {city: chennai, s: day, p: "2027-03-15", wd: Mon},
+         {city: delhi, s: day, p: "2027-03-15", wd: Mon}, {city: mumbai, s: night, p: "2027-03-15", wd: Mon}]}
+  - {m: mithuna, kind: star, transit: "2027-06-15", time: "18:35",
+     c: [{city: kolkata, s: night, p: "2027-06-15", wd: Tue}, {city: chennai, s: night, p: "2027-06-15", wd: Tue, barely: true},
+         {city: delhi, s: day, p: "2027-06-15", wd: Tue}, {city: mumbai, s: day, p: "2027-06-15", wd: Tue}]}
+  - {m: karkata, kind: map, transit: "2027-07-17", time: "05:24",
+     c: [{city: kolkata, s: day, p: "2027-07-17", wd: Sat}, {city: chennai, s: night, p: "2027-07-16", wd: Fri},
+         {city: delhi, s: night, p: "2027-07-16", wd: Fri}, {city: mumbai, s: night, p: "2027-07-16", wd: Fri}]}
+
+# Map for the one "Map" row (Karkaṭa, Jul 16/17). Empty = still pending; the
+# pending-link partial shows a "not ready yet" placeholder. Set a URL to turn it into a real link.
+map_url: ""
+
+# Saṅkalpa names, in Devanagari: "<name>-सङ्क्रमण-पुण्य-काले".
+# Sāyana saṅkramaṇa-s are named by puṇya-kāla type (विष्णुपदी: id % 3 == 2, षडशीति: id % 3 == 0),
+# nirayana ones by rāśi.
+deva:
+  uttarayana: उत्तरायण
+  dakshinayana: दक्षिणायन
+  vishuva: विषुव
+  vishnupadi: विष्णुपदी
+  shadashiti: षडशीति
+  mesha: मेष
+  vrishabha: वृषभ
+  mithuna: मिथुन
+  karkata: कर्कट
+  simha: सिंह
+  kanya: कन्या
+  tula: तुला
+  vrishchika: वृश्चिक
+  dhanus: धनुः
+  makara: मकर
+  kumbha: कुम्भ
+  mina: मीन

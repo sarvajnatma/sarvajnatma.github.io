@@ -71,8 +71,12 @@ buildFuture = true        # show announced programmes whose dates are still ahea
 # ---------------------------------------------------------------------
 #  Main menu (same order in every language; labels come from i18n/*.toml)
 # ---------------------------------------------------------------------
-# Top level: Home (added by the header partial), Education, Research, About, Donate.
+# Top level: Home (added by the header partial), Awareness, Education, Research, About, Donate.
 # Trustees and Contact are children of About (shown as a submenu).
+[[menus.main]]
+  identifier = "awareness"
+  pageRef = "/awareness"
+  weight = 5
 [[menus.main]]
   identifier = "education"
   pageRef = "/education"
@@ -95,12 +99,6 @@ buildFuture = true        # show announced programmes whose dates are still ahea
   parent = "about"
   pageRef = "/about/contact"
   weight = 32
-# Prachāra / Outreach is hidden for now. To bring it back, remove the
-# "build" lines from content/*/prachara/_index.md and un-comment these:
-# [[menus.main]]
-#   identifier = "prachara"
-#   pageRef = "/prachara"
-#   weight = 25
 [[menus.main]]
   identifier = "donate"
   pageRef = "/donate"

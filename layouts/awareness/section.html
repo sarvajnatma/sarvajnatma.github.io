@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="prose awareness">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
+  </header>
+  {{ .Content }}
+</div>
+<section class="listing">
+  {{ range .RegularPages }}{{ partial "card.html" . }}{{ end }}
+</section>
+{{ end }}

@@ -9,9 +9,9 @@ weight: 60
 
 <!-- Retire this ongoing-programme donation (and the Razorpay page for the 2612 Shibiram, params.razorpayShibiramPage) around 2027-01-15. -->
 
-## வரவிருப்பது: வைதிக விஜ்ஞான ஶிபிரம், டிசம்பர் 2026
+## வைதிக விஜ்ஞான ஶிபிரம், டிசம்பர் 2026
 
-திருவானைக்காவில் 2026 டிச 20–22 நடைபெறவிருக்கும் முதல் [வைதிக விஜ்ஞான ஶிபிரத்துக்கு](/ta/education/2612-vaidika-vijnana-shibiram/) உபகாரம் செய்ய:
+திருவானைக்காவில் 2026 டிச 20–22 நடைபெற்ற முதல் [வைதிக விஜ்ஞான ஶிபிரத்துக்கு](/ta/education/2612-vaidika-vijnana-shibiram/) உபகாரம் செய்ய:
 
 {{< donate-button label="ஶிபிரத்துக்கு நன்கொடை அளிக்க" page="razorpayShibiramPage" >}}
 

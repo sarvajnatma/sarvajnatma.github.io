@@ -6,7 +6,6 @@ date: 2026-12-20
 when: "Parābhava Dhanus 5~7 · 2026 December 20~22"
 venue: "Śrī Kāmakoṭi Pīṭham Śaṅkara Maṭham, Tiruvānaikkā"
 subtitle: "Academic collaboration: Anaadi Foundation"
-upcoming: true
 ---
 
 With the anugraha of the Jagadguru Śaṅkarācāryas, the first “**Vaidika Vijñāna Śibiram**” for Veda Pāṭhaśālā students will be held at **our Śrī Kāmakoṭi Pīṭham’s Śaṅkara Maṭham in the puṇya-kṣetram of Tiruvānaikkā**, from current Parābhava year's Dhanur masa 5\~7 (**2026 December 20\~22**), **coinciding with the Uttarāyaṇa puṇya-kāla (Dhanus 7 = December 22)**.

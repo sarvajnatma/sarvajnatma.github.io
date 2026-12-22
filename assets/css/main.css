@@ -394,5 +394,3 @@ details.sk-about summary { cursor: pointer; font-weight: 700; color: var(--sk-re
 /* Imported article blocks (Nakṣatra Darśaḥ) */
 .prose p.ctr { text-align: center; }
 .prose p.rgt { text-align: right; }
-.prose p.ctr img { max-width: min(100%, 26rem); border-radius: 6px; border: 1px solid var(--line); }
-.nd-banner { width: 100%; height: auto; border-radius: 6px; display: block; margin: 0 0 1rem; }

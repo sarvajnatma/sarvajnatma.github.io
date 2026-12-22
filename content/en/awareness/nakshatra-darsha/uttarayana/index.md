@@ -102,12 +102,12 @@ authors: ["Shriramana Sharma"]
 <li>Therefore I pray that āstikas should consider these matters, and if found appropriate, observe the puṇya kāla of the physically visible Uttarāyaṇa, and be the object of the anugraha of (Sarveśvara who is the antaryāmī of) Sūrya Bhagavān.</li>
 </ul>
 
-<h2>In the current Śubhakṛt year</h2>
+<h2>In the current Parābhava year</h2>
 
 <p class="ctr">(Sāyana) Uttarāyaṇa Puṇya Kāla</p>
 
-<p class="ctr">2022 December 22</p>
+<p class="ctr">2026 December 22</p>
 
 <p class="ctr">Makara Saṅkramaṇa Puṇya Kāla</p>
 
-<p class="ctr">2023 January 15</p>
+<p class="ctr">2027 January 15</p>

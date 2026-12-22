@@ -35,21 +35,21 @@ authors: ["Shriramana Sharma"]
 
 <p>Likewise snāna, śrāddha/tarpaṇa, japa, dāna are there for Dakṣiṇāyana Puṇya Kāla.</p>
 
-<h2>In the current Śobhana year</h2>
+<h2>In the coming Plavaṅga year</h2>
 
 <p class="ctr">Dakṣiṇāyana Saṅkramaṇa -<br>
-Mithuna 7, 2023-Jun-21, night 20:27</p>
+Mithuna 7, 2027-Jun-21, night 19:40</p>
 
 <p class="ctr">Puṇya Kāla Day (previous daytime) -<br>
-Mithuna 7, 2023-Jun-21</p>
+Mithuna 7, 2027-Jun-21</p>
 
 <p class="ctr"><strong>Karkaṭa Saṅkramaṇa</strong> -<br>
-Mithuna 32, 2023-Jul-16 (per calendar 17), late night 4:42</p>
+2027-Jul-17, early morning 05:24 (before sunrise in most of Bhārat, after sunrise in Kolkata)</p>
 
 <p class="ctr">Puṇya Kāla Day (previous daytime) -<br>
-Mithuna 32, 2023-Jul-16</p>
+2027-Jul-16 (at Kolkata, 2027-Jul-17)</p>
 
-<p>This is as per modern calculations based on observations. In olden day vākya gaṇita, they have given that Karkaṭa Saṅkramaṇa is on Karkaṭa 1, 2023-Jul-17 at Ujjayinī Madhyama Ghaṭī 16:16 and since this is during the day, the same day is Puṇya Kāla.</p>
+<p>This is as per modern calculations based on observations; the whole year’s saṅkramaṇa puṇya kālas are in the <a href="../../sankramana/">table of saṅkramaṇa puṇya kālas</a>. As an example from 2023 (the Śobhana year), in olden day vākya gaṇita, they had given that Karkaṭa Saṅkramaṇa is on Karkaṭa 1, 2023-Jul-17 at Ujjayinī Madhyama Ghaṭī 16:16 and since this is during the day, the same day is Puṇya Kāla.</p>
 
 <h2>Dharma Śāstra Pramāṇas</h2>
 

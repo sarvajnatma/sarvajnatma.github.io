@@ -1,7 +1,7 @@
 ---
 title: "Sūrya Saṅkramaṇa Puṇya Kāla-s"
 subtitle: "The 24 saṅkramaṇa-s, December 2026 – December 2027"
-summary: "The twenty-four Sūrya saṅkramaṇa puṇya kāla-s (12 sāyana and 12 nirayana) from Dec 2026 to Dec 2027, with the rules for observing them."
+summary: "The twenty-four Sūrya saṅkramaṇa puṇya kāla-s (12 sāyana and 12 nirayaṇa) from Dec 2026 to Dec 2027, with the rules for observing them."
 weight: 20
 cssclass: awareness
 authors: ["Shriramana Sharma"]
@@ -9,15 +9,15 @@ authors: ["Shriramana Sharma"]
 
 <span class="em-r">v5227 – CE 2026/7 – Parābhava~Plavaṅga</span>
 
-The path on the sky in which the graha-s travel is divided into 12 parts. As per the nirayana system of reckoning based on nakṣatra-s, these parts are called rāśi-s. The entry of the graha-s from one of these into another is called nirayana saṅkramaṇa/saṅkrānti (or rāśi peyarchi in Tamil).
+The path on the sky in which the graha-s travel is divided into 12 parts. As per the nirayaṇa system of reckoning based on nakṣatra-s, these parts are called rāśi-s. The entry of the graha-s from one of these into another is called nirayaṇa saṅkramaṇa/saṅkrānti (or rāśi peyarchi in Tamil).
 
-The <span class="em-r">nirayana saṅkramaṇa</span> times of all graha-s are said to be excellent <span class="em-r">puṇya kāla-s</span> for snāna, dāna, japa, śrāddha/tarpaṇa, vrata, homa and other puṇya activities. But the same are however to be avoided for maṅgala kārya-s such as vivāha.
+The <span class="em-r">nirayaṇa saṅkramaṇa</span> times of all graha-s are said to be excellent <span class="em-r">puṇya kāla-s</span> for snāna, dāna, japa, śrāddha/tarpaṇa, vrata, homa and other puṇya activities. But the same are however to be avoided for maṅgala kārya-s such as vivāha.
 
 Especially the <span class="em-p">Sūrya's saṅkramaṇa-s are important</span>. These are the ones observed since a long time as the “starts of the months” (*mātha pirappu* in Tamil). Further, there are also the <span class="em-r">sāyana saṅkramaṇa puṇya kāla-s</span> as per the sāyana system of reckoning based on the Uttarāyaṇa and Dakṣiṇāyana which are the movement of the Sūrya northwards and southwards.
 
-Once upon a time the sāyana and nirayana saṅkramaṇa-s happened together. Nowadays the sāyana saṅkramaṇa-s occur about 24 days earlier. So these are to be observed separately. It is also said that <span class="em-p">these are more sacred</span> because it is due to these that the lengths of the day and night, the basis of nitya anuṣṭhāna, changes. For further details see – [article 1](../nakshatra-darsha/uttarayana/), [article 2](../nakshatra-darsha/dakshinayana/).
+Once upon a time the sāyana and nirayaṇa saṅkramaṇa-s happened together. Nowadays the sāyana saṅkramaṇa-s occur about 24 days earlier. So these are to be observed separately. It is also said that <span class="em-p">these are more sacred</span> because it is due to these that the lengths of the day and night, the basis of nitya anuṣṭhāna, changes. For further details see – [article 1](../nakshatra-darsha/uttarayana/), [article 2](../nakshatra-darsha/dakshinayana/).
 
-<span class="em-p">**Puṇya kāla nirṇaya is common to sāyana and nirayana**</span>. It is of five types: Uttarāyaṇa, Dakṣiṇāyana, Viṣuva, Viṣṇupadī and Ṣaḍaśīti. In reality the first three names are meaningful only for sāyana. However the same rules are used for the respective nirayana saṅkramaṇa-s also.
+<span class="em-p">**Puṇya kāla nirṇaya is common to sāyana and nirayaṇa**</span>. It is of five types: Uttarāyaṇa, Dakṣiṇāyana, Viṣuva, Viṣṇupadī and Ṣaḍaśīti. In reality the first three names are meaningful only for sāyana. However the same rules are used for the respective nirayaṇa saṅkramaṇa-s also.
 
 **It is very good to observe at least the ayana-s and viṣuva-s among the saṅkramaṇa-s.**
 
@@ -61,6 +61,6 @@ Karkaṭa (Dakṣiṇāyana): Kolkata, Saturday 17 July. Chennai, Delhi and Mumb
 
 ## Anuṣṭhānam
 
-Along with the daily pañcāṅga etc details, name the saṅkramaṇa in the saṅkalpa as “<span class="em-r">**&lt;event&gt;-सङ्क्रमण-पुण्य-काले**</span> snānam / śrāddham / … kariṣye”. The sāyana saṅkramaṇa-s are named by their puṇya kāla type (the Viṣṇupadī ones are saṅkramaṇa numbers 2, 5, 8, 11 and the Ṣaḍaśīti ones 3, 6, 9, 12), and the nirayana saṅkramaṇa-s by their rāśi.
+Along with the daily pañcāṅga etc details, name the saṅkramaṇa in the saṅkalpa as “<span class="em-r">**&lt;event&gt;-सङ्क्रमण-पुण्य-काले**</span> snānam / śrāddham / … kariṣye”. The sāyana saṅkramaṇa-s are named by their puṇya kāla type (the Viṣṇupadī ones are saṅkramaṇa numbers 2, 5, 8, 11 and the Ṣaḍaśīti ones 3, 6, 9, 12), and the nirayaṇa saṅkramaṇa-s by their rāśi.
 
 {{< sankalpa-table >}}

@@ -27,13 +27,13 @@ authors: ["Shriramana Sharma"]
 
 <h2>Uttarāyaṇa Puṇya Kāla Śrāddha/Tarpaṇa</h2>
 
-<p>Upon this, many āstikas asked “If so then when should we do the Uttarāyaṇa Puṇya Kāla Śrāddha/Tarpaṇas?” We had written in that article itself that “the Śāstra say to perform snāna, śrāddha/tarpaṇa, japa, dana etc in these puṇya kālas” along with pramāṇa vacana. Thinking to introduce lesser known matters step by step, we had not written about the śrāddha/tarpaṇas at the conclusion of the article.</p>
+<p>Upon this, many āstikas asked “If so then when should we do the Uttarāyaṇa Puṇya Kāla Śrāddha/Tarpaṇas?” We had written in that article itself that “the Śāstra say to perform snāna, śrāddha/tarpaṇa, japa, dāna etc in these puṇya kālas” along with pramāṇa vacana. Thinking to introduce lesser known matters step by step, we had not written about the śrāddha/tarpaṇas at the conclusion of the article.</p>
 
 <p>Despite this, that readers, understanding the matter, asked the above question was a cause to be happy. Therefore, we had replied via social media that as per the above śāstra that “Since the uttarāyaṇa visible to the eye is on Dhanus 7 that is 2022-Dec-22, it would be appropriate to do it on that day itself” but also that “Śrāddha/tarpaṇas are also to be done on Makara 1 that is 2023-Jan-15 for Makara Saṅkramaṇa”.</p>
 
 <h2>Dakṣiṇāyana Puṇya Kāla Śrāddha/Tarpaṇa</h2>
 
-<p>Likewise snāna, śrāddha/tarpaṇa, japa, dana are there for Dakṣiṇāyana Puṇya Kāla.</p>
+<p>Likewise snāna, śrāddha/tarpaṇa, japa, dāna are there for Dakṣiṇāyana Puṇya Kāla.</p>
 
 <h2>In the current Śobhana year</h2>
 

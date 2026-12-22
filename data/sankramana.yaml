@@ -1,5 +1,5 @@
 # Sūrya saṅkramaṇa puṇya-kāla table, Dec 2026 – Dec 2027.
-# Source: input-materials/awareness/sankramanas-2027.tsv (+ handover .md).
+# Source: _aux/input-materials/awareness/sankramanas-2027.tsv (+ handover .md).
 # s = sāyana half, n = nirayana half. d = puṇya-kāla date, wd = weekday as given.
 # t = "HH:MM" | prev | next | map ; star = true for the ⚹ marker ; y = show year.
 # A "map" half has d and wd as two-item lists (the puṇya date differs by city).

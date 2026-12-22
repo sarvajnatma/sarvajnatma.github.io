@@ -4,7 +4,7 @@ description: "ஶ்ரீ காஞ்சீ காமகோடி பீடா
 weight: 11
 ---
 
-<!-- DRAFT for review: text taken from the ODT files in input-materials/about-trust; check against the scans. -->
+<!-- DRAFT for review: text taken from the ODT files in _aux/input-materials/about-trust; check against the scans. -->
 
 ## மூல ஆவணம்
 

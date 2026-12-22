@@ -206,7 +206,7 @@ git remote add origin https://github.com/sarvajnatma/sarvajnatma.github.io.git
 git push -u origin main
 ```
 
-(`input-materials/` is listed in `.gitignore`, so the trust deed and other
+(`_aux/` is listed in `.gitignore`, so the trust deed and other
 source files are **not** uploaded. The repository is public.)
 
 Then on GitHub open the repository → **Settings → Pages** and under
@@ -265,3 +265,10 @@ saṅkramaṇa-s, flagged-row detail per city, Devanagari saṅkalpa names) and
 are translated in `i18n/*.toml`. When the saṅkramaṇa map is ready, set
 `map_url` in `data/sankramana.yaml`: the "Map" placeholder (hover/focus
 tooltip "pending") then becomes a real link everywhere.
+
+### The `_aux/` folder (not published, not in Git)
+`_aux/` is listed in `.gitignore` and holds working material that is not part of the site:
+- `_aux/input-materials/`: the source documents given for each part of the site (trust deed, Shrimukham, awareness ODTs and tables, the Mahākāla clock project, …).
+- `_aux/previews/`: standalone design previews (e.g. the saṅkramaṇa card layouts).
+- `_aux/for-later-use/`: files kept for use elsewhere later (e.g. the Nakṣatra Darśaḥ conferment photo, banner and logo).
+Nothing under `_aux/` is read by Hugo or published.

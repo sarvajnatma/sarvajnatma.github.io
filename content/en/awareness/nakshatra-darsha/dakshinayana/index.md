@@ -4,7 +4,7 @@ subtitle: "Dakṣiṇāyana Puṇya Kāla,  and Veda Dharma Śāstra References"
 summary: "Dakṣiṇāyana puṇya kāla, with references from the Veda, Dharma Śāstra and Siddhānta texts."
 weight: 20
 cssclass: awareness
-authors: ["Shriramana Sharma"]
+authors: ["nakshatradarsha"]
 ---
 
 <p class="rgt">5125 Śobhana Year Mithuna 07, 2023-June-21</p>

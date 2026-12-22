@@ -8,7 +8,7 @@ weight: 50
 
 सर्वज्ञात्मप्रतिष्ठानस्य न्यासिनः —
 
-{{< trustee name="डा॰ श्रीरमणशर्मा" role="प्रबन्धन्यासी" >}}{{< /trustee >}}
+{{< trustee name="डा॰ श्रीरमणशर्मा" role="प्रबन्धन्यासी" id="nakshatradarsha" >}}{{< /trustee >}}
 
 {{< trustee name="डा॰ वेणुगोपालन् शङ्करन्" role="न्यासी" >}}{{< /trustee >}}
 

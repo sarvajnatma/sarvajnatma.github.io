@@ -4,7 +4,7 @@ subtitle: "மகர ஸங்க்ராந்தியைப் போலவ�
 summary: "மகர ஸங்க்ராந்தியைப் போலவே (ஸாயன) உத்தராயணமும் சிறந்த புண்ய காலம்."
 weight: 10
 cssclass: awareness
-authors: ["ஶ்ரீரமண ஶர்மா"]
+authors: ["nakshatradarsha"]
 ---
 
 <p class="rgt">5124 ஶுபக்ருத் ௵ மார்கழி ௴ 20, 2023-ஜன-04</p>

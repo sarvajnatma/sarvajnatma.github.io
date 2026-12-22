@@ -4,7 +4,7 @@ subtitle: "The Sun does not rise in the same East always!"
 summary: "The four ayana and viṣuva puṇya kāla-s from the current Uttarāyaṇa (22 Dec 2026): when they fall and why they matter."
 weight: 10
 cssclass: awareness
-authors: ["Shriramana Sharma"]
+authors: ["nakshatradarsha"]
 ---
 
 Though we call the direction the Sun rises as East, every day it keeps moving slightly northwards or southwards compared to the previous day. Likewise setting in the West also moves north- and southwards. The six month period moving northward is **Uttarāyaṇa**. That of southward movement is **Dakṣiṇāyana**. In the middle of these the time **Viṣuva** is at three months. Yearly **only on the two Viṣuva-s the Sun rises in the true East and sets to the true West**.

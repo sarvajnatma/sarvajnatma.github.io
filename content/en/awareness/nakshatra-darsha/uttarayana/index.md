@@ -4,7 +4,7 @@ subtitle: "(Sāyana) Uttarāyaṇa is also a great puṇya kāla like Makara Sa�
 summary: "Sāyana Uttarāyaṇa is also a great puṇya kāla, like Makara Saṅkrānti: what saṅkramaṇa is, why Uttarāyaṇa is special, and the references in the siddhānta texts."
 weight: 10
 cssclass: awareness
-authors: ["Shriramana Sharma"]
+authors: ["nakshatradarsha"]
 ---
 
 <p class="rgt">5124 Śubhakṛt Year Mithuna 07, 2023-June-21</p>

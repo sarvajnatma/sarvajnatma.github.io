@@ -4,7 +4,7 @@ subtitle: "The traditional way of measuring the day"
 summary: "How the day is divided into 60 nāḍikā and each nāḍikā into 60 vināḍikā, how this matches hours, minutes and seconds, and how it matches the Sun's motion among the stars."
 weight: 30
 cssclass: awareness
-authors: ["Shriramana Sharma"]
+authors: ["nakshatradarsha"]
 ---
 
 When a date is given as, for example, “Dhanus 06th **49n43**”, the part after the day number is a time of day in the traditional system of **nāḍikā** and **vināḍikā**, written *nāḍikā:vināḍikā* (here, 49 nāḍikā and 43 vināḍikā). The day is counted from the start of the Mahākāla day, that is mean sunrise at Ujjayinī (06:26:56 IST): see [Mahākāla Time](../mahakala-time/).

@@ -4,7 +4,7 @@ subtitle: "The 24 saṅkramaṇa-s, December 2026 – December 2027"
 summary: "The twenty-four Sūrya saṅkramaṇa puṇya kāla-s (12 sāyana and 12 nirayaṇa) from Dec 2026 to Dec 2027, with the rules for observing them."
 weight: 20
 cssclass: awareness
-authors: ["Shriramana Sharma"]
+authors: ["nakshatradarsha"]
 ---
 
 <span class="em-r">v5227 – CE 2026/7 – Parābhava~Plavaṅga</span>

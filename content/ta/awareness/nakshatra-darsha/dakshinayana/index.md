@@ -4,7 +4,7 @@ subtitle: "தக்ஷிணாயன புண்ய காலமும்,  �
 summary: "தக்ஷிணாயன புண்ய காலமும் வேத தர்ம சாஸ்த்ர மேற்கோள்களும்."
 weight: 20
 cssclass: awareness
-authors: ["ஶ்ரீரமண ஶர்மா"]
+authors: ["nakshatradarsha"]
 ---
 
 <p class="rgt">5125 ஶோபன ௵ ஆனி ௴ 6 ௳, 2023-ஜூன்-20</p>

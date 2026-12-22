@@ -3,7 +3,7 @@ title: "வாக்யம் சரியா த்ருக் சரியா
 subtitle: "வாக்ய கணிதம் சரியா த்ருக்கணிதம் சரியா?"
 weight: 30
 cssclass: awareness
-authors: ["ஶ்ரீரமண ஶர்மா"]
+authors: ["nakshatradarsha"]
 ---
 
 <h2>ஸாராம்சம்</h2>

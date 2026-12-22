@@ -2,7 +2,7 @@
 title: "नाडिका विनाडिका च"
 subtitle: "दिनमापनस्य पारम्परिकी पद्धतिः"
 summary: "दिनस्य 60 नाडिकासु, नाडिकायाः 60 विनाडिकासु च विभागः; होरा-मिनिट्-सेकण्ड्भिः सह, नक्षत्रमध्ये सूर्यस्य गत्या सह च तस्य सम्बन्धः।"
-weight: 30
+weight: 60
 cssclass: awareness
 draft_translation: true
 authors: ["nakshatradarsha"]

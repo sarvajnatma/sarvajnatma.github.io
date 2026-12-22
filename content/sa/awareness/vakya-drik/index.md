@@ -1,7 +1,7 @@
 ---
 title: "वाक्यं सम्यक् किं वा दृक् सम्यक्?"
 subtitle: "वाक्यगणितं सम्यक् किं वा दृग्गणितम्?"
-weight: 30
+weight: 50
 cssclass: awareness
 authors: ["nakshatradarsha"]
 draft_translation: true

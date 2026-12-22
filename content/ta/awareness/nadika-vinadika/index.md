@@ -2,7 +2,7 @@
 title: "நாழிகை, விநாழிகை"
 subtitle: "பகலை அளக்கும் பாரம்பரிய முறை"
 summary: "நாளை 60 நாழிகைகளாகவும், ஒரு நாழிகையை 60 விநாழிகைகளாகவும் பிரிப்பது; மணி, நிமிடம், விநாடியுடனும் ஸூர்யன் நக்ஷத்ரங்களிடையே நகர்வதுடனும் இதன் தொடர்பு."
-weight: 30
+weight: 60
 cssclass: awareness
 draft_translation: true
 authors: ["nakshatradarsha"]

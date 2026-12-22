@@ -1,12 +1,13 @@
 ---
-title: "Dakṣiṇāyana Puṇya Kāla"
-subtitle: "Dakṣiṇāyana Puṇya Kāla,  and Veda Dharma Śāstra References"
+title: "About Sāyana Saṅkramaṇas Part 2"
+subtitle: "(Dakṣiṇāyana Puṇya Kāla)"
 summary: "Dakṣiṇāyana puṇya kāla, with references from the Veda, Dharma Śāstra and Siddhānta texts."
-weight: 20
+weight: 40
 cssclass: awareness
 authors: ["nakshatradarsha"]
 ---
 
+<h2 class="lead">Dakṣiṇāyana Puṇya Kāla,  and Veda Dharma Śāstra References</h2>
 <p class="rgt">5125 Śobhana Year Mithuna 07, 2023-June-21</p>
 
 <h2>Uttarāyaṇa Article published earlier</h2>
@@ -49,7 +50,7 @@ Mithuna 7, 2027-Jun-21</p>
 <p class="ctr">Puṇya Kāla Day (previous daytime) -<br>
 2027-Jul-16 (at Kolkata, 2027-Jul-17)</p>
 
-<p>This is as per modern calculations based on observations; the whole year’s saṅkramaṇa puṇya kālas are in the <a href="../../sankramana/">table of saṅkramaṇa puṇya kālas</a>. As an example from 2023 (the Śobhana year), in olden day vākya gaṇita, they had given that Karkaṭa Saṅkramaṇa is on Karkaṭa 1, 2023-Jul-17 at Ujjayinī Madhyama Ghaṭī 16:16 and since this is during the day, the same day is Puṇya Kāla.</p>
+<p>This is as per modern calculations based on observations; the whole year’s saṅkramaṇa puṇya kālas are in the <a href="../sankramana/">table of saṅkramaṇa puṇya kālas</a>. As an example from 2023 (the Śobhana year), in olden day vākya gaṇita, they had given that Karkaṭa Saṅkramaṇa is on Karkaṭa 1, 2023-Jul-17 at Ujjayinī Madhyama Ghaṭī 16:16 and since this is during the day, the same day is Puṇya Kāla.</p>
 
 <h2>Dharma Śāstra Pramāṇas</h2>
 

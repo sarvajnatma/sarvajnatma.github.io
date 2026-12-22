@@ -2,7 +2,7 @@
 title: "Nāḍikā and Vināḍikā"
 subtitle: "The traditional way of measuring the day"
 summary: "How the day is divided into 60 nāḍikā and each nāḍikā into 60 vināḍikā, how this matches hours, minutes and seconds, and how it matches the Sun's motion among the stars."
-weight: 30
+weight: 60
 cssclass: awareness
 draft_translation: true
 authors: ["nakshatradarsha"]

@@ -1,7 +1,7 @@
 ---
 title: "வாக்யம் சரியா த்ருக் சரியா"
 subtitle: "வாக்ய கணிதம் சரியா த்ருக்கணிதம் சரியா?"
-weight: 30
+weight: 50
 cssclass: awareness
 authors: ["nakshatradarsha"]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Vākya or Dṛk: Which Is Correct?"
 subtitle: "Is vākya gaṇita correct, or dṛggaṇita?"
-weight: 30
+weight: 50
 cssclass: awareness
 authors: ["nakshatradarsha"]
 draft_translation: true

@@ -15,7 +15,7 @@ The <span class="em-r">nirayaṇa saṅkramaṇa</span> times of all graha-s are
 
 Especially the <span class="em-p">Sūrya's saṅkramaṇa-s are important</span>. These are the ones observed since a long time as the “starts of the months” (*mātha pirappu* in Tamil). Further, there are also the <span class="em-r">sāyana saṅkramaṇa puṇya kāla-s</span> as per the sāyana system of reckoning based on the Uttarāyaṇa and Dakṣiṇāyana which are the movement of the Sūrya northwards and southwards.
 
-Once upon a time the sāyana and nirayaṇa saṅkramaṇa-s happened together. Nowadays the sāyana saṅkramaṇa-s occur about 24 days earlier. So these are to be observed separately. It is also said that <span class="em-p">these are more sacred</span> because it is due to these that the lengths of the day and night, the basis of nitya anuṣṭhāna, changes. For further details see – [article 1](../nakshatra-darsha/uttarayana/), [article 2](../nakshatra-darsha/dakshinayana/).
+Once upon a time the sāyana and nirayaṇa saṅkramaṇa-s happened together. Nowadays the sāyana saṅkramaṇa-s occur about 24 days earlier. So these are to be observed separately. It is also said that <span class="em-p">these are more sacred</span> because it is due to these that the lengths of the day and night, the basis of nitya anuṣṭhāna, changes. For further details see – [article 1](../uttarayana/), [article 2](../dakshinayana/).
 
 <span class="em-p">**Puṇya kāla nirṇaya is common to sāyana and nirayaṇa**</span>. It is of five types: Uttarāyaṇa, Dakṣiṇāyana, Viṣuva, Viṣṇupadī and Ṣaḍaśīti. In reality the first three names are meaningful only for sāyana. However the same rules are used for the respective nirayaṇa saṅkramaṇa-s also.
 

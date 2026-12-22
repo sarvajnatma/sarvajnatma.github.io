@@ -2,7 +2,7 @@
 title: "Mahākāla Time"
 subtitle: "A new name for the standard time of our Bhāratīya astronomy tradition"
 summary: "Mahākāla Time is the mean time at the longitude of Ujjayinī, the prime meridian of Bhāratīya astronomy for over 1500 years. A live clock and a converter between Mahākāla time (nāḍikā:vināḍī:tatpara) and IST."
-weight: 40
+weight: 70
 cssclass: awareness
 authors: ["nakshatradarsha"]
 ---

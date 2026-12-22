@@ -44,10 +44,9 @@ Sarvajnatma's own text, but the adaptation is still unverified).
 | `awareness/ayana-vishuva` | exists, unverified · DRAFT label | exists, unverified | exists, unverified |
 | `awareness/mahakala-time` | exists, unverified · DRAFT label | exists, unverified · DRAFT label | exists, unverified |
 | `awareness/nadika-vinadika` | exists, unverified · DRAFT label | exists, unverified · DRAFT label | exists, unverified · DRAFT label |
-| `awareness/nakshatra-darsha/` | exists, unverified · DRAFT label | exists, unverified | exists, unverified |
-| `awareness/nakshatra-darsha/dakshinayana` | — | exists, unverified | exists, unverified |
-| `awareness/nakshatra-darsha/uttarayana` | — | exists, unverified | exists, unverified |
-| `awareness/nakshatra-darsha/vakya-drik` | exists, unverified · DRAFT label | exists, unverified | exists, unverified · DRAFT label |
+| `awareness/dakshinayana` | — | exists, unverified | exists, unverified |
+| `awareness/uttarayana` | — | exists, unverified | exists, unverified |
+| `awareness/vakya-drik` | exists, unverified · DRAFT label | exists, unverified | exists, unverified · DRAFT label |
 | `awareness/sankramana` | exists, unverified · DRAFT label | exists, unverified | exists, unverified |
 | `donate` | Claude draft from ta/en, unverified · DRAFT label | source (supplied by Sarvajnatma) | source (supplied by Sarvajnatma) |
 | `education/` | Claude draft from ta/en, unverified · DRAFT label | source (supplied by Sarvajnatma) | source (supplied by Sarvajnatma) |
@@ -68,5 +67,5 @@ Sarvajnatma's own text, but the adaptation is still unverified).
 
 Notes
 - Awareness pages: the English and Tamil text taken from Sarvajnatma's own documents (ayana sheet, saṅkramaṇa tables, Mahākāla clock explanation, Nakṣatra Darśaḥ articles) is original; Claude's additions and all Samskritam text are unreviewed. Pages where Claude drafted the text in the Awareness section carry the label.
-- `awareness/nakshatra-darsha/*` articles exist in the language they were written in (Uttarāyaṇa and Dakṣiṇāyana in ta and en, Vākya/Dṛk in ta); the English and Samskritam Vākya/Dṛk versions are Claude drafts (DRAFT label).
+- `awareness/uttarayana` and `awareness/dakshinayana` ("About Sāyana Saṅkramaṇas" Parts 1 and 2, imported from the Nakṣatra Darśaḥ site) and `awareness/vakya-drik` exist in the language they were written in (Uttarāyaṇa and Dakṣiṇāyana in ta and en, Vākya/Dṛk in ta); the English and Samskritam Vākya/Dṛk versions are Claude drafts (DRAFT label).
 - `search` is a utility page with no running text and `research/articles` is hidden; neither is labelled.

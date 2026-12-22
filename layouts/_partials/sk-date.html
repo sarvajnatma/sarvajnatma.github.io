@@ -2,7 +2,7 @@
 {{- $d := .d -}}{{- $w := .wd -}}
 {{- if reflect.IsSlice $d -}}
 {{- $a := time.AsTime (index $d 0) -}}{{- $b := time.AsTime (index $d 1) -}}
-{{- i18n (printf "mon%d" (int $a.Month)) }} {{ $a.Day }}/{{ $b.Day }}, {{ i18n (printf "wd_%s" (lower (index $w 0))) }}/{{ i18n (printf "wd_%s" (lower (index $w 1))) -}}
+{{- if .y }}{{ $a.Year }} {{ end }}{{ i18n (printf "mon%d" (int $a.Month)) }} {{ $a.Day }}/{{ $b.Day }}, {{ i18n (printf "wd_%s" (lower (index $w 0))) }}/{{ i18n (printf "wd_%s" (lower (index $w 1))) -}}
 {{- else -}}
 {{- $a := time.AsTime $d -}}
 {{- if .y }}{{ $a.Year }} {{ end }}{{ i18n (printf "mon%d" (int $a.Month)) }} {{ $a.Day }}, {{ i18n (printf "wd_%s" (lower $w)) -}}

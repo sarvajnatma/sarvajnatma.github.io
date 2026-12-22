@@ -1,6 +1,6 @@
 {{/* The 24-saṅkramaṇa table (data/sankramana.yaml), coloured like the source documents. */}}
 {{ $rows := site.Data.sankramana.rows }}
-<div class="sk-wrap" role="region" tabindex="0" aria-label="{{ i18n "sk_table_label" }}">
+<div class="sk-wrap sk-main" role="region" tabindex="0" aria-label="{{ i18n "sk_table_label" }}">
 <table class="sk">
   <thead>
     <tr><th colspan="2" class="sk-blank"></th><th colspan="3" class="sk-red">{{ i18n "sk_sayana" }}</th><th colspan="3" class="sk-red gs">{{ i18n "sk_nirayana" }}</th></tr>
@@ -19,4 +19,18 @@
   </tbody>
 </table>
 </div>
-<p class="sk-hint">{{ i18n "sk_scroll" }}</p>
+<div class="sk-cards">
+{{ range $i, $r := $rows }}
+<article class="sk-card sk-row-{{ if modBool (add $i 1) 2 }}b{{ else }}a{{ end }}">
+  <div class="sk-card-top"><span class="sk-no">{{ add $i 1 }}</span> {{ i18n (printf "ty_%s" $r.type) }}</div>
+  {{ range $k, $h := (slice (dict "k" "sy" "h" $r.s) (dict "k" "ni" "h" $r.n)) }}
+  <div class="sk-half sk-{{ .k }}">
+    <div class="sk-lab">{{ if eq .k "sy" }}{{ i18n "sk_sayana" }}{{ else }}{{ i18n "sk_nirayana" }}{{ end }}</div>
+    <div class="sk-nm">{{ i18n (printf "%s_%s" .k .h.m) }}</div>
+    <div class="sk-wh">{{ partial "sk-date.html" (dict "d" .h.d "wd" .h.wd "y" true) }}{{ if eq .h.t "map" }} – {{ partial "pending-link.html" (dict "label" (i18n "sk_map") "url" site.Data.sankramana.map_url) }}{{ else }} · {{ if eq .h.t "prev" }}{{ i18n "sk_prev" }}{{ else if eq .h.t "next" }}{{ i18n "sk_next" }}{{ else }}{{ .h.t }}{{ if .h.star }} <a class="sk-star" href="#sk-flagged">⚹</a>{{ end }}{{ end }}{{ end }}</div>
+  </div>
+  {{ end }}
+</article>
+{{ end }}
+</div>
+

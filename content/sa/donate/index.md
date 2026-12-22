@@ -3,6 +3,7 @@ aliases: # legacy-redirect
   - /donate/ # legacy-redirect
 title: "दानम्"
 weight: 60
+draft_translation: true
 ---
 
 भवतां दानं वेदपाठशालाछात्राणां कृते प्रतिष्ठानस्य शिक्षणकार्यक्रमान्, अनुसन्धानं, प्रकाशनानि च पोषयति।

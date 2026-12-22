@@ -4,6 +4,7 @@ aliases: # legacy-redirect
 layout: "page"
 title: "प्रतिष्ठानपरिचयः"
 weight: 10
+draft_translation: true
 ---
 
 सर्वज्ञात्मप्रतिष्ठानं नाम भारतीयविद्यानां शिक्षणस्य अनुसन्धानस्य च अभिवृद्धये समर्पिता संस्था।

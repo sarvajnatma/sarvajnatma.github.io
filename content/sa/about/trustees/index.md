@@ -4,6 +4,7 @@ aliases:
   - /trustees/ # legacy-redirect
 title: "न्यासिनः"
 weight: 50
+draft_translation: true
 ---
 
 सर्वज्ञात्मप्रतिष्ठानस्य न्यासिनः —

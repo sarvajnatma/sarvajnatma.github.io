@@ -4,6 +4,7 @@ aliases:
   - /contact/ # legacy-redirect
 title: "सम्पर्कः"
 weight: 70
+draft_translation: true
 ---
 
 **सर्वज्ञात्मप्रतिष्ठानम्**  

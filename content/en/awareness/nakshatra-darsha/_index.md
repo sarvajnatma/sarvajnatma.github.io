@@ -11,6 +11,4 @@ cssclass: awareness
 
 <p class="ctr">ஜய ஜய ஶங்கர ஹர ஹர ஶங்கர जय जय शङ्कर हर हर शङ्कर</p>
 
-<p class="ctr">𑌜𑌯 𑌜𑌯 𑌶𑌙𑍍𑌕𑌰 𑌹𑌰 𑌹𑌰 𑌶𑌙𑍍𑌕𑌰 jaya jaya śaṅkara hara hara śaṅkara</p>
-
 <p class="ctr">Sayana Uttarayana is also a punya kala - 1) <a href="uttarayana/">explanation</a>, 2) FAQ</p>

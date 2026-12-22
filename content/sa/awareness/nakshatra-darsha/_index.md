@@ -11,8 +11,6 @@ cssclass: awareness
 
 <p class="ctr">ஜய ஜய ஶங்கர ஹர ஹர ஶங்கர जय जय शङ्कर हर हर शङ्कर</p>
 
-<p class="ctr">𑌜𑌯 𑌜𑌯 𑌶𑌙𑍍𑌕𑌰 𑌹𑌰 𑌹𑌰 𑌶𑌙𑍍𑌕𑌰 jaya jaya śaṅkara hara hara śaṅkara</p>
-
 एते लेखाः सम्प्रति तमिळ्-आङ्ग्लभाषयोः एव उपलभ्यन्ते (संस्कृतानुवादः अद्यापि न सिद्धः):
 
 - सायनम् उत्तरायणम् अपि पुण्यकालः — [தமிழ்](/ta/awareness/nakshatra-darsha/uttarayana/) · [English](/en/awareness/nakshatra-darsha/uttarayana/)

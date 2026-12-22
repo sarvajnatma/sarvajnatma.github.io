@@ -1,0 +1,3 @@
+{{/* Small notice for text not yet reviewed by Sarvajnatma. Set `draft_translation: true` in the page's front matter;
+     remove that one line once the page has been verified (and update docs/translation-status.md). */}}
+{{ if .Params.draft_translation }}<p class="draft-notice" role="note"><span class="draft-tag">{{ i18n "draft_label" }}</span> {{ i18n "draft_notice" }}</p>{{ end }}

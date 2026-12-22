@@ -13,6 +13,13 @@ Drafts written by Claude (and anything not listed as verified) must be reviewed 
 - `exists, unverified`: published but not yet reviewed.
 - `—`: no such language version.
 
+**DRAFT label.** A page-language that is an unreviewed translation shows a small "DRAFT / प्रारूपम् / வரைவு" notice
+near the top. It is switched on by one front-matter line, `draft_translation: true`, and removed by deleting that line
+when Sarvajnatma verifies the page (then also update the row below). This file stays the source of truth: the rows
+marked `DRAFT label` below are exactly the pages carrying that line. Original-language pages carry no label. For pages
+other than Shrimukham and the Awareness pages, the original language has not been recorded, so no label is set yet;
+ask Sarvajnatma which language each was written in and add the label to the translations.
+
 **Keeping it current.** Whenever a page or a translation is added or changed, update its row in the
 same commit; when Sarvajnatma verifies a version, change its status here (and add the date).
 Rows that are changed after verification go back to `exists, unverified`.
@@ -29,14 +36,14 @@ Sarvajnatma's own text, but the adaptation is still unverified).
 | `about/contact` | exists, unverified | exists, unverified | exists, unverified |
 | `about/trustees` | exists, unverified | exists, unverified | exists, unverified |
 | `awareness/` | exists, unverified | exists, unverified | exists, unverified |
-| `awareness/ayana-vishuva` | exists, unverified | exists, unverified | exists, unverified |
-| `awareness/mahakala-time` | exists, unverified | exists, unverified | exists, unverified |
-| `awareness/nadika-vinadika` | exists, unverified | exists, unverified | exists, unverified |
+| `awareness/ayana-vishuva` | exists, unverified · DRAFT label | exists, unverified | exists, unverified |
+| `awareness/mahakala-time` | exists, unverified · DRAFT label | exists, unverified · DRAFT label | exists, unverified |
+| `awareness/nadika-vinadika` | exists, unverified · DRAFT label | exists, unverified · DRAFT label | exists, unverified · DRAFT label |
 | `awareness/nakshatra-darsha/` | exists, unverified | exists, unverified | exists, unverified |
 | `awareness/nakshatra-darsha/dakshinayana` | — | exists, unverified | exists, unverified |
 | `awareness/nakshatra-darsha/uttarayana` | — | exists, unverified | exists, unverified |
-| `awareness/nakshatra-darsha/vakyam-drik` | — | exists, unverified | — |
-| `awareness/sankramana` | exists, unverified | exists, unverified | exists, unverified |
+| `awareness/nakshatra-darsha/vakya-drik` | exists, unverified · DRAFT label | exists, unverified | exists, unverified · DRAFT label |
+| `awareness/sankramana` | exists, unverified · DRAFT label | exists, unverified | exists, unverified |
 | `donate` | exists, unverified | exists, unverified | exists, unverified |
 | `education/` | exists, unverified | exists, unverified | exists, unverified |
 | `education/2505-vaidika-samskriti-shibiram` | exists, unverified | exists, unverified | exists, unverified |
@@ -55,5 +62,6 @@ Sarvajnatma's own text, but the adaptation is still unverified).
 | `terms` | — | — | exists, unverified |
 
 Notes
-- `awareness/nakshatra-darsha/*` (except the index) exist only in the language they were originally written in (ta, en; the Vākya/Dṛk article only in ta); the Samskritam index page is Claude's draft.
-- The original language of pages other than Shrimukham is not recorded here yet; fill in `source` when known.
+- Awareness pages: the English and Tamil text taken from Sarvajnatma's own documents (ayana sheet, saṅkramaṇa tables, Mahākāla clock explanation, Nakṣatra Darśaḥ articles) is original; Claude's additions and all Samskritam text are unreviewed.
+- `awareness/nakshatra-darsha/*` articles (except the index) exist only in the language they were written in: Uttarāyaṇa and Dakṣiṇāyana in ta and en, Vākya/Dṛk in ta; its English and Samskritam versions are Claude drafts (DRAFT label).
+- The original language of pages other than Shrimukham and the Awareness pages is not recorded yet; fill in `source` when known.

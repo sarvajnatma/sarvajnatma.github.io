@@ -4,6 +4,7 @@ subtitle: "सूर्यः प्रतिदिनं न समानाय
 summary: "वर्तमानात् उत्तरायणात् (2026 डिसेम्बर् 22) आरभ्य आगामिनः चत्वारः अयनविषुवपुण्यकालाः।"
 weight: 10
 cssclass: awareness
+draft_translation: true
 authors: ["nakshatradarsha"]
 ---
 

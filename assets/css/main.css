@@ -412,3 +412,7 @@ details.sk-about summary { cursor: pointer; font-weight: 700; color: var(--sk-re
 .sk-half.sk-ni .sk-nm, .sk-half.sk-ni .sk-wh { color: var(--sk-purple); }
 .sk-wh { font-size: .95rem; }
 .sk-card a { color: inherit; }
+
+/* "DRAFT" notice for unreviewed translations (front matter: draft_translation: true) */
+.draft-notice { display: inline-flex; gap: .5rem; align-items: baseline; margin: .2rem 0 1rem; padding: .15rem .7rem; font-size: .85rem; color: var(--muted); border: 1px dashed var(--accent-2); border-radius: 4px; background: var(--surface); }
+.draft-tag { font-weight: 700; letter-spacing: .06em; color: var(--accent-2); }

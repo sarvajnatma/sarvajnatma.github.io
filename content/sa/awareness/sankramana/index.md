@@ -4,6 +4,7 @@ subtitle: "चतुर्विंशतिः सङ्क्रमणान�
 summary: "2026 डिसेम्बर् तः 2027 डिसेम्बर् पर्यन्तं चतुर्विंशतिः सूर्यसङ्क्रमणपुण्यकालाः (12 सायनाः, 12 निरयणाः) तेषाम् अनुष्ठाननियमाश्च।"
 weight: 20
 cssclass: awareness
+draft_translation: true
 authors: ["nakshatradarsha"]
 ---
 

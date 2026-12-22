@@ -19,13 +19,13 @@ authors: ["श्रीरमणशर्मा"]
 
 ## होरा-मिनिट्-सेकण्ड्भिः सह तुलना
 
-24 होरात्मके दिने 60 नाडिकाः सन्ति, अतः:
+24 होरात्मके दिने (महाकालसमये, एकस्मात् मध्यमसूर्योदयात् अग्रिममध्यमसूर्योदयपर्यन्तम्) 60 नाडिकाः सन्ति, अतः:
 
 <div class="sk-wrap">
 <table class="sk">
 <thead><tr class="sk-cols"><th>पारम्परिकं मानम्</th><th>दिनस्य भागः</th><th>घटीसमयः</th><th>सूर्यगतिः (स्थूलतः)</th></tr></thead>
 <tbody>
-<tr class="sk-row-a"><td class="sk-sy sk-name">1 दिनम् (मध्यमसूर्योदयात् मध्यमसूर्योदयपर्यन्तम्)</td><td>60 नाडिकाः</td><td>24 होराः</td><td>1°</td></tr>
+<tr class="sk-row-a"><td class="sk-sy sk-name">1 दिनम्</td><td>60 नाडिकाः</td><td>24 होराः</td><td>1°</td></tr>
 <tr class="sk-row-b"><td class="sk-ni sk-name">1 नाडिका</td><td>1/60</td><td>24 मिनिट्</td><td>1′ (कला)</td></tr>
 <tr class="sk-row-a"><td class="sk-sy sk-name">2½ नाडिकाः</td><td>1/24</td><td>1 होरा</td><td>2½′</td></tr>
 <tr class="sk-row-b"><td class="sk-ni sk-name">1 विनाडिका</td><td>1/3600</td><td>24 सेकण्ड्</td><td>1″ (विकला)</td></tr>

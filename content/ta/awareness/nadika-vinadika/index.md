@@ -19,13 +19,13 @@ authors: ["ஶ்ரீரமண ஶர்மா"]
 
 ## மணி, நிமிடம், விநாடியுடன் ஒப்பீடு
 
-24 மணி நேரமுள்ள ஒரு நாளில் 60 நாழிகைகள் உள்ளன. எனவே:
+24 மணி நேரமுள்ள ஒரு நாளில் (மஹாகால நேரத்தில், ஒரு சராசரி ஸூர்யோதயம் முதல் அடுத்த சராசரி ஸூர்யோதயம் வரை) 60 நாழிகைகள் உள்ளன. எனவே:
 
 <div class="sk-wrap">
 <table class="sk">
 <thead><tr class="sk-cols"><th>பாரம்பரிய அளவு</th><th>நாளின் பகுதி</th><th>கடிகார நேரம்</th><th>ஸூர்யன் நகர்வு (தோராயம்)</th></tr></thead>
 <tbody>
-<tr class="sk-row-a"><td class="sk-sy sk-name">1 நாள் (சராசரி ஸூர்யோதயம் முதல் சராசரி ஸூர்யோதயம் வரை)</td><td>60 நாழிகை</td><td>24 மணி</td><td>1°</td></tr>
+<tr class="sk-row-a"><td class="sk-sy sk-name">1 நாள்</td><td>60 நாழிகை</td><td>24 மணி</td><td>1°</td></tr>
 <tr class="sk-row-b"><td class="sk-ni sk-name">1 நாழிகை</td><td>1/60</td><td>24 நிமிடம்</td><td>1′ (ஒரு கலை)</td></tr>
 <tr class="sk-row-a"><td class="sk-sy sk-name">2½ நாழிகை</td><td>1/24</td><td>1 மணி</td><td>2½′</td></tr>
 <tr class="sk-row-b"><td class="sk-ni sk-name">1 விநாழிகை</td><td>1/3600</td><td>24 விநாடி</td><td>1″ (ஒரு விகலை)</td></tr>

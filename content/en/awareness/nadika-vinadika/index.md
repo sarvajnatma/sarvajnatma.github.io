@@ -19,13 +19,13 @@ This is the same sexagesimal (base-60) pattern as in hours, minutes and seconds.
 
 ## Comparison with hours, minutes and seconds
 
-A day of 24 hours has 60 nāḍikā, so:
+A day of 24 hours (counted in Mahākāla time, from mean sunrise to the next mean sunrise) has 60 nāḍikā, so:
 
 <div class="sk-wrap">
 <table class="sk">
 <thead><tr class="sk-cols"><th>Traditional</th><th>Part of the day</th><th>Clock time</th><th>Sun’s motion (rough)</th></tr></thead>
 <tbody>
-<tr class="sk-row-a"><td class="sk-sy sk-name">1 day (mean sunrise to mean sunrise)</td><td>60 nāḍikā</td><td>24 h</td><td>1°</td></tr>
+<tr class="sk-row-a"><td class="sk-sy sk-name">1 day</td><td>60 nāḍikā</td><td>24 h</td><td>1°</td></tr>
 <tr class="sk-row-b"><td class="sk-ni sk-name">1 nāḍikā</td><td>1/60</td><td>24 min</td><td>1′ (arcminute)</td></tr>
 <tr class="sk-row-a"><td class="sk-sy sk-name">2½ nāḍikā</td><td>1/24</td><td>1 h</td><td>2½′</td></tr>
 <tr class="sk-row-b"><td class="sk-ni sk-name">1 vināḍikā</td><td>1/3600</td><td>24 s</td><td>1″ (arcsecond)</td></tr>

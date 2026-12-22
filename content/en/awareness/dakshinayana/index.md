@@ -1,13 +1,12 @@
 ---
 title: "About Sāyana Saṅkramaṇas Part 2"
-subtitle: "(Dakṣiṇāyana Puṇya Kāla)"
+subtitle: "Dakṣiṇāyana Puṇya Kāla, and Veda Dharma Śāstra References"
 summary: "Dakṣiṇāyana puṇya kāla, with references from the Veda, Dharma Śāstra and Siddhānta texts."
 weight: 40
 cssclass: awareness
 authors: ["nakshatradarsha"]
 ---
 
-<h2 class="lead">Dakṣiṇāyana Puṇya Kāla,  and Veda Dharma Śāstra References</h2>
 <p class="rgt">5125 Śobhana Year Mithuna 07, 2023-June-21</p>
 
 <h2>Uttarāyaṇa Article published earlier</h2>

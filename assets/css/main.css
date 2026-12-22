@@ -417,7 +417,6 @@ details.sk-about summary { cursor: pointer; font-weight: 700; color: var(--sk-re
 .draft-notice { display: inline-flex; gap: .5rem; align-items: baseline; margin: .2rem 0 1rem; padding: .15rem .7rem; font-size: .85rem; color: var(--muted); border: 1px dashed var(--accent-2); border-radius: 4px; background: var(--surface); }
 .draft-tag { font-weight: 700; letter-spacing: .06em; color: var(--accent-2); }
 
-.prose h2.lead { margin: 0 0 .8rem; text-align: center; font-size: 1.1rem; color: var(--sk-purple); }
 
 /* ---------- Breadcrumbs ---------- */
 .breadcrumbs { max-width: var(--measure); margin: 0 auto .6rem; font-size: .85rem; color: var(--muted); }

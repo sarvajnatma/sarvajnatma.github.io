@@ -14,5 +14,3 @@ cssclass: awareness
 <p class="ctr">𑌜𑌯 𑌜𑌯 𑌶𑌙𑍍𑌕𑌰 𑌹𑌰 𑌹𑌰 𑌶𑌙𑍍𑌕𑌰 jaya jaya śaṅkara hara hara śaṅkara</p>
 
 <p class="ctr">ஸாயன உத்தராயணமும் புண்ய காலம் - 1) <a href="uttarayana/">விளக்கம்</a>, 2) கேள்வி பதில்கள்</p>
-
-<p class="ctr"><a href="intro/">நக்ஷத்ர தர்ஶரைப் பற்றி</a></p>

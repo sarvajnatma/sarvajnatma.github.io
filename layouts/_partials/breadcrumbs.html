@@ -1,0 +1,16 @@
+{{/* Breadcrumb trail mirroring the URL/section hierarchy: Home › Section › Page. Not shown on the home page. */}}
+{{ if not .IsHome }}
+{{ $crumbs := slice }}
+{{ range .Ancestors.Reverse }}{{ $crumbs = $crumbs | append (dict "t" (cond .IsHome (i18n "home") .LinkTitle) "u" .Permalink "r" .RelPermalink) }}{{ end }}
+<nav class="breadcrumbs" aria-label="{{ i18n "breadcrumb" }}">
+  <ol>
+    {{ range $crumbs }}<li><a href="{{ .r }}">{{ .t }}</a></li>
+    {{ end }}<li aria-current="page">{{ .LinkTitle }}</li>
+  </ol>
+</nav>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{{- range $i, $c := $crumbs }}{"@type":"ListItem","position":{{ add $i 1 }},"name":{{ $c.t }},"item":{{ $c.u }}},{{ end -}}
+{"@type":"ListItem","position":{{ add (len $crumbs) 1 }},"name":{{ .LinkTitle }},"item":{{ .Permalink }}}]}
+</script>
+{{ end }}

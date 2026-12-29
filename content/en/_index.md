@@ -9,7 +9,7 @@ pillars:
     text: "Its origin and aims."
   - title: "Educational Programmes"
     link: "/education/"
-    text: "The upcoming Vaidika Vijñāna Śibiram and past programmes."
+    text: "The Vaidika Vijñāna Śibiram of December 2026 and earlier programmes."
   - title: "Donate"
     link: "/donate/"
     text: "Support the work of the Pratiṣṭhānam."
